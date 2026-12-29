@@ -1,0 +1,191 @@
+# kategori | rumi (é = e taling; * selepas kata = k akhir ialah kaf) | maksud | english | ayat contoh | tahap
+[keluarga|Keluarga]
+ibu | emak, orang yang melahirkan kita | mother | Ibu memasak nasi di dapur. | 1
+bapa | ayah | father | Bapa pergi ke pejabat. | 1
+abang | saudara lelaki yang lebih tua | elder brother | Abang bermain bola di padang. | 1
+kakak | saudara perempuan yang lebih tua | elder sister | Kakak membaca buku cerita. | 1
+adik | saudara yang lebih muda | younger sibling | Adik minum susu. | 1
+datuk | bapa kepada ibu atau bapa | grandfather | Datuk suka minum kopi. | 1
+nénék | ibu kepada ibu atau bapa | grandmother | Nenek duduk di atas kerusi. | 1
+anak | keturunan pertama ibu bapa | child | Anak kucing itu comel. | 1
+saudara | adik-beradik atau ahli keluarga | relative | Dia saudara saya. | 2
+keluarga | ibu, bapa dan anak-anak | family | Keluarga saya tinggal di kampung. | 2
+suami | pasangan lelaki seorang isteri | husband | Suami kakak seorang guru. | 2
+isteri | pasangan perempuan seorang suami | wife | Isteri abang pandai memasak. | 2
+cucu | anak kepada anak | grandchild | Datuk memeluk cucu dengan gembira. | 1
+bayi | anak yang baru lahir | baby | Bayi itu sedang tidur. | 1
+[makanan|Makanan]
+nasi | beras yang sudah dimasak | cooked rice | Saya suka makan nasi. | 1
+roti | makanan daripada tepung yang dibakar | bread | Adik makan roti pagi ini. | 1
+ikan | haiwan air yang boleh dimakan | fish | Ibu membeli ikan di pasar. | 1
+sayur | tumbuhan yang dimakan sebagai lauk | vegetable | Sayur baik untuk badan. | 1
+telur | benda bulat yang dihasilkan ayam | egg | Saya makan telur pagi ini. | 1
+gula | bahan pemanis | sugar | Jangan makan banyak gula. | 1
+garam | bahan yang masin | salt | Masukkan sedikit garam. | 1
+susu | minuman putih daripada lembu atau kambing | milk | Susu itu masih panas. | 1
+kopi | minuman hitam daripada biji kopi | coffee | Bapa minum kopi setiap pagi. | 1
+buah | hasil pokok yang boleh dimakan | fruit | Buah itu manis. | 1
+kelapa | buah untuk membuat santan | coconut | Pokok kelapa itu tinggi. | 2
+pisang | buah berkulit kuning | banana | Monyet suka makan pisang. | 1
+durian | buah berduri, raja buah | durian | Durian ialah raja buah. | 2
+kuih | makanan manis tradisional | traditional cake | Nenek membuat kuih. | 2
+air | cecair yang diminum | water | Saya minum air sejuk. | 2
+[haiwan|Haiwan]
+kucing | haiwan peliharaan yang mengiau | cat | Kucing itu tidur di atas meja. | 1
+ayam | haiwan ternakan yang berkokok | chicken | Ayam berkokok pada waktu pagi. | 1
+itik | haiwan yang pandai berenang | duck | Itik berenang di sungai. | 1
+lembu | haiwan ternakan yang memberi susu | cow | Lembu makan rumput di padang. | 1
+kambing | haiwan ternakan yang mengembek | goat | Kambing itu makan daun. | 1
+kuda | haiwan yang boleh ditunggang | horse | Kuda berlari laju. | 1
+gajah | haiwan besar yang berbelalai | elephant | Gajah mempunyai belalai panjang. | 1
+harimau | haiwan liar yang berbelang | tiger | Harimau tinggal di hutan. | 2
+monyét | haiwan yang pandai memanjat | monkey | Monyet memanjat pokok. | 1
+ular | haiwan yang menjalar | snake | Ular itu sangat panjang. | 1
+burung | haiwan yang bersayap | bird | Burung terbang di langit. | 1
+buaya | haiwan besar di sungai | crocodile | Buaya tinggal di sungai. | 1
+semut | serangga kecil yang rajin | ant | Semut suka gula. | 1
+nyamuk | serangga yang menggigit | mosquito | Nyamuk menggigit tangan saya. | 1
+arnab | haiwan bertelinga panjang | rabbit | Arnab makan sayur. | 2
+[sekolah|Sekolah]
+buku | helaian kertas yang dijilid untuk dibaca | book | Buku itu di atas meja. | 1
+guru | orang yang mengajar | teacher | Guru mengajar murid membaca. | 1
+murid | orang yang belajar di sekolah | pupil | Murid itu rajin belajar. | 1
+sekolah | tempat belajar | school | Kami pergi ke sekolah. | 1
+pén | alat menulis berdakwat | pen | Saya menulis dengan pen. | 1
+pénsél | alat menulis yang boleh dipadam | pencil | Pensel saya patah. | 2
+kertas | bahan nipis untuk ditulis | paper | Tulis nama di atas kertas. | 2
+méja | perabot tempat menulis atau makan | table | Meja ini baru. | 1
+kerusi | perabot tempat duduk | chair | Kerusi itu tinggi. | 1
+bég | bekas untuk membawa barang | bag | Beg saya berwarna merah. | 2
+kelas | bilik belajar | class | Kelas kami bersih. | 1
+huruf | tanda bunyi dalam tulisan | letter | Huruf ini mudah ditulis. | 2
+pelajaran | perkara yang dipelajari | lesson | Pelajaran hari ini mudah. | 3
+ilmu | pengetahuan | knowledge | Ilmu itu cahaya. | 3
+[nombor|Nombor]
+satu | bilangan 1 | one | Saya ada satu buku. | 1
+dua | bilangan 2 | two | Ali ada dua ekor kucing. | 1
+tiga | bilangan 3 | three | Tiga orang murid membaca. | 1
+empat | bilangan 4 | four | Meja ada empat kaki. | 1
+lima | bilangan 5 | five | Tangan ada lima jari. | 1
+enam | bilangan 6 | six | Enam ekor itik berenang. | 1
+tujuh | bilangan 7 | seven | Seminggu ada tujuh hari. | 1
+lapan | bilangan 8 | eight | Ibu membeli lapan biji telur. | 1
+sembilan | bilangan 9 | nine | Sembilan orang sedang menunggu. | 2
+sepuluh | bilangan 10 | ten | Saya ada sepuluh jari. | 2
+sebelas | bilangan 11 | eleven | Sebelas orang bermain bola. | 2
+seratus | bilangan 100 | one hundred | Harga buku itu seratus ringgit. | 3
+seribu | bilangan 1000 | one thousand | Seribu orang datang ke sini. | 3
+kosong | bilangan 0; tiada isi | zero, empty | Rumah itu kosong. | 2
+[warna|Warna]
+mérah | warna darah | red | Bunga itu merah. | 1
+putih | warna susu | white | Baju sekolah saya putih. | 1
+hitam | warna arang | black | Kucing hitam itu tidur. | 1
+kuning | warna buah pisang masak | yellow | Bunga kuning itu cantik. | 1
+hijau | warna daun | green | Daun pokok berwarna hijau. | 2
+biru | warna langit | blue | Langit biru sangat indah. | 1
+ungu | warna buah manggis | purple | Dia memakai baju ungu. | 2
+kelabu | warna abu | grey | Awan itu kelabu. | 2
+coklat* | warna tanah | brown | Lembu itu berwarna coklat. | 2
+warna | rupa seperti merah, biru dan hijau | colour | Apa warna baju kamu? | 1
+cerah | terang | bright | Hari ini cerah. | 1
+gelap | tidak terang | dark | Bilik itu gelap. | 1
+[rumah|Barang Rumah]
+rumah | tempat tinggal | house | Rumah saya di tepi sungai. | 1
+pintu | tempat keluar masuk | door | Tolong buka pintu. | 1
+tingkap | bukaan pada dinding untuk udara | window | Tutup tingkap itu. | 2
+bilik | ruang di dalam rumah | room | Bilik saya kecil. | 1
+dapur | tempat memasak | kitchen | Ibu ada di dapur. | 1
+lampu | alat yang memberi cahaya | lamp | Lampu itu terang. | 1
+katil | tempat tidur | bed | Adik tidur di atas katil. | 1
+bantal | alas kepala | pillow | Bantal ini lembut. | 1
+pinggan | bekas untuk makanan | plate | Pinggan itu bersih. | 2
+cawan | bekas untuk minum | cup | Cawan itu penuh dengan air. | 1
+sudu | alat menyuap makanan | spoon | Saya makan dengan sudu. | 1
+pisau | alat memotong | knife | Pisau itu tajam. | 2
+kunci | alat membuka pintu | key | Di mana kunci rumah? | 1
+tikar | alas duduk di lantai | mat | Kami duduk di atas tikar. | 1
+jam | alat menunjukkan waktu | clock | Jam itu sudah rosak. | 1
+[badan|Anggota Badan]
+kepala | bahagian badan paling atas | head | Kepala saya sakit. | 2
+mata | anggota untuk melihat | eye | Mata adik hitam. | 1
+telinga | anggota untuk mendengar | ear | Arnab mempunyai telinga panjang. | 2
+hidung | anggota untuk menghidu | nose | Hidung gajah panjang. | 1
+mulut | anggota untuk makan dan bercakap | mouth | Buka mulut kamu. | 1
+gigi | anggota untuk mengunyah | tooth | Gosok gigi setiap pagi. | 1
+tangan | anggota untuk memegang | hand | Basuh tangan sebelum makan. | 1
+kaki | anggota untuk berjalan | foot, leg | Kaki datuk sakit. | 1
+rambut | bulu di kepala | hair | Rambut kakak panjang. | 1
+jari | hujung tangan atau kaki | finger | Jari saya luka. | 1
+perut | bahagian badan tempat makanan dicerna | stomach | Perut saya lapar. | 1
+bahu | bahagian di atas lengan | shoulder | Bapa memegang bahu saya. | 2
+lutut | sendi tengah kaki | knee | Lutut adik luka. | 1
+dada | bahagian depan badan | chest | Dada saya sakit. | 1
+lidah | anggota untuk merasa | tongue | Lidah tidak bertulang. | 1
+[alam|Alam]
+matahari | bintang yang menyinari bumi | sun | Matahari terbit di timur. | 3
+bulan | jasad langit pada waktu malam | moon | Bulan malam ini terang. | 1
+bintang | cahaya kecil di langit malam | star | Bintang bersinar di langit. | 1
+langit | ruang di atas bumi | sky | Langit malam sangat gelap. | 1
+bumi | tempat kita tinggal | earth | Bumi ini luas. | 1
+laut | kawasan air masin yang luas | sea | Laut itu biru. | 2
+sungai | air yang mengalir ke laut | river | Air sungai itu jernih. | 2
+gunung | tanah yang sangat tinggi | mountain | Gunung itu tinggi. | 1
+hutan | kawasan banyak pokok | forest | Hutan itu gelap. | 1
+hujan | air yang turun dari awan | rain | Hujan turun dengan lebat. | 1
+angin | udara yang bergerak | wind | Angin bertiup kuat. | 1
+pokok | tumbuhan yang berbatang | tree | Burung ada di atas pokok. | 1
+bunga | bahagian tumbuhan yang cantik | flower | Bunga itu wangi. | 1
+daun | bahagian tumbuhan yang hijau | leaf | Daun itu jatuh ke tanah. | 2
+batu | benda keras dari bumi | stone | Batu itu besar. | 1
+[kenderaan|Pengangkutan]
+keréta | kenderaan beroda empat | car | Kereta bapa berwarna putih. | 1
+bas | kenderaan besar untuk ramai orang | bus | Saya naik bas ke sekolah. | 1
+basikal | kenderaan beroda dua yang dikayuh | bicycle | Abang menunggang basikal. | 2
+lori | kenderaan untuk membawa barang | lorry | Lori itu membawa pasir. | 1
+perahu | kenderaan air yang kecil | boat | Perahu itu di tepi sungai. | 2
+kapal | kenderaan air yang besar | ship | Kapal itu sangat besar. | 1
+jalan | laluan kenderaan | road | Jalan ini sempit. | 1
+motosikal | kenderaan beroda dua yang berenjin | motorcycle | Motosikal abang laju. | 3
+teksi | kereta sewa | taxi | Kami naik teksi ke pasar. | 2
+laju | cepat bergerak | fast | Kereta itu laju. | 1
+[agama|Agama]
+masjid | tempat umat Islam beribadat | mosque | Bapa solat di masjid. | 3
+surau | tempat solat yang kecil | prayer house | Surau itu bersih. | 2
+solat | ibadat wajib lima waktu | prayer | Solat lima waktu itu wajib. | 3
+doa | permohonan kepada Tuhan | supplication | Kami membaca doa sebelum makan. | 3
+puasa | menahan lapar dan dahaga | fasting | Kami berpuasa pada bulan Ramadan. | 2
+zakat | harta yang wajib dikeluarkan | alms | Zakat membantu orang miskin. | 3
+agama | kepercayaan kepada Tuhan | religion | Islam ialah agama saya. | 2
+Tuhan | Yang Maha Esa | God | Kami bersyukur kepada Tuhan. | 2
+sembahyang | menunaikan solat | to pray | Ibu sembahyang di rumah. | 2
+kitab | buku, terutama buku agama | book, scripture | Datuk membaca kitab. | 3
+adab | tingkah laku yang baik | good manners | Murid itu ada adab. | 3
+[aktiviti|Aktiviti Harian]
+makan | memasukkan makanan ke mulut | to eat | Kami makan bersama. | 1
+minum | memasukkan air ke mulut | to drink | Saya minum air. | 1
+tidur | berehat dengan memejamkan mata | to sleep | Adik tidur awal. | 1
+mandi | membersihkan badan dengan air | to bathe | Saya mandi pagi. | 1
+baca | melihat dan memahami tulisan | to read | Baca buku ini. | 1
+tulis | membuat huruf dengan pen | to write | Tulis nama kamu. | 1
+jalan-jalan | bersiar-siar | to stroll | Kami jalan-jalan di taman. | 2
+main | melakukan sesuatu untuk seronok | to play | Jangan main api. | 2
+masak | menyediakan makanan dengan api | to cook | Masak nasi untuk kami. | 1
+basuh | membersihkan dengan air | to wash | Basuh pinggan itu. | 1
+duduk | meletakkan badan di atas kerusi | to sit | Sila duduk di sini. | 1
+pergi | bergerak ke suatu tempat | to go | Saya mahu pergi ke pasar. | 1
+datang | tiba ke suatu tempat | to come | Nenek datang ke rumah kami. | 1
+belajar | mencari ilmu | to study | Saya belajar tulisan Jawi. | 2
+[kerja|Tempat Kerja]
+kerja | usaha untuk hidup | work | Bapa pergi kerja. | 1
+pejabat | tempat bekerja | office | Pejabat itu besar. | 2
+gaji | bayaran untuk kerja | salary | Gaji abang cukup. | 1
+majikan | orang yang memberi kerja | employer | Majikan itu baik. | 2
+pekerja | orang yang bekerja | worker | Pekerja itu rajin. | 2
+petani | orang yang bertani | farmer | Petani menanam padi. | 2
+nelayan | orang yang menangkap ikan | fisherman | Nelayan menangkap ikan di laut. | 2
+doktor | orang yang merawat pesakit | doctor | Doktor itu merawat datuk. | 2
+polis | orang yang menjaga keselamatan | police | Polis menangkap pencuri. | 2
+kilang | tempat membuat barang | factory | Kilang itu di tepi jalan. | 1
+kedai | tempat menjual barang | shop | Kedai itu dibuka pagi. | 2
+surat | tulisan yang dihantar kepada orang | letter | Saya menulis surat. | 2
+mesyuarat | perjumpaan untuk berbincang | meeting | Mesyuarat itu pada hari ini. | 3

@@ -1,0 +1,21 @@
+/** Lists every clip the app needs → tools/audio-list.json. [group, id, spoken text] */
+import fs from 'node:fs';
+const W = JSON.parse(fs.readFileSync('src/data/words.json', 'utf8')), T = JSON.parse(fs.readFileSync('src/data/texts.json', 'utf8'));
+const out: string[][] = [];
+const names = 'alif ba ta ta-marbutah sa jim ca ha kho dal zal ro zai sin syin sod dod to zo ain ghain nga fa pa qaf kaf ga lam mim nun wau va hamzah ya ye nya'.split(' ');
+names.forEach((n) => out.push(['huruf', 'h:' + n, n.replace('-', ' ')]));
+for (const c of ['b', 'c', 'd', 'g', 'h', 'j', 'k', 'l', 'm', 'n', 'p', 'r', 's', 't', 'w', 'y', 'ng', 'ny']) for (const v of 'aiu') out.push(['suku', 'k:' + c + v, c + v]);
+const seen = new Set<string>();
+const word = (r: string) => { if (!seen.has(r)) { seen.add(r); out.push(['kata', 'w:' + r, r]); } };
+W.words.forEach((w: any) => word(w.rumi.toLowerCase()));
+['serai', 'seri', 'nganga', 'nyanyi', 'baju', 'cuci', 'cara', 'jari', 'paku', 'padi', 'bola', 'topi', 'lagu', 'kota', 'roda', 'tangga', 'jingga', 'harga', 'cempaka', 'negara', 'cerita', 'pulau', 'pantai', 'pandai', 'kerbau', 'naik', 'jauh', 'baik', 'budak', 'fikir', 'zaman', 'khabar', 'syarikat', 'video', 'universiti'].forEach(word);
+const LX = JSON.parse(fs.readFileSync('src/data/lexicon.json', 'utf8'));
+JSON.parse(fs.readFileSync('src/data/letters.json', 'utf8')).forEach((l: any) => l.contoh.forEach(word)); JSON.parse(fs.readFileSync('src/data/rules.json', 'utf8')).forEach((r: any) => r.contoh.forEach(word));
+JSON.parse(fs.readFileSync('src/data/curriculum.json', 'utf8')).lessons.forEach((l: any) => { for (const b of l.blocks) if (['words', 'join', 'why'].includes(b.t)) b.x.forEach(word); else if (b.t === 'compare2') b.x.forEach((x: any) => word(x[0])); });
+[...seen].forEach((w) => { if (!LX[w]) console.log('?', w); });
+W.words.forEach((w: any) => out.push(['ayat', 's:' + w.ayat, w.ayat]));
+T.sentences.forEach((s: any) => out.push(['ayat', 's:' + s.rumi, s.rumi]));
+T.passages.forEach((p: any) => p.lines.forEach((l: string) => l.includes(' ') && out.push(['petikan', 's:' + l, l])));
+const u = [...new Map(out.map((x) => [x[1], x])).values()];
+fs.writeFileSync('tools/audio-list.json', JSON.stringify(u));
+console.log(u.length);

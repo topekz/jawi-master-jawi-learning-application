@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+@import '@fontsource/alegreya/latin-700.css';
+@import '@fontsource/alegreya/latin-800.css';
+@import '@fontsource/alegreya-sans/latin-400.css';
+@import '@fontsource/alegreya-sans/latin-500.css';
+@import '@fontsource/alegreya-sans/latin-700.css';
+@import '@fontsource/noto-naskh-arabic/arabic-400.css';
+@import '@fontsource/noto-naskh-arabic/arabic-600.css';
+@import '@fontsource/scheherazade-new/arabic-400.css';
+@import '@fontsource/scheherazade-new/arabic-700.css';
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbf6e9, #0a1f19);
+  --paper: light-dark(#fffdf6, #123028);
+  --sunk: light-dark(#f2ead4, #0e271f);
+  --line: light-dark(#ddd0ae, #2a5145);
+  --ink: light-dark(#1d2b25, #f3ecd9);
+  --mute: light-dark(#56645b, #afc2b6);
+  --brand: light-dark(#0b5d46, #6fcaa6);
+  --brand-fill: light-dark(#0b5d46, #17795d);
+  --field: light-dark(#0b5d46, #07382b);
+  --field-deep: light-dark(#063d2f, #042319);
+  --on-field: #fdf7e6;
+  --on-field-mute: #c4dccd;
+  --tint: light-dark(#dfeee1, #1a4438);
+  --gold: light-dark(#8a6414, #e2bb62);
+  --gold-fill: #d9ae4e;
+  --gold-tint: light-dark(#f6e6bd, #46391a);
+  --bad: light-dark(#a23420, #f49a86);
+  --bad-tint: light-dark(#f8ded5, #4a241c);
+}
+:root[data-theme='light'] { color-scheme: light; }
+:root[data-theme='dark'] { color-scheme: dark; }
+
+@theme inline {
+  --color-bg: var(--bg); --color-paper: var(--paper); --color-sunk: var(--sunk); --color-line: var(--line);
+  --color-ink: var(--ink); --color-mute: var(--mute); --color-brand: var(--brand); --color-brandfill: var(--brand-fill);
+  --color-field: var(--field); --color-fielddeep: var(--field-deep); --color-onfield: var(--on-field); --color-onfieldmute: var(--on-field-mute);
+  --color-tint: var(--tint); --color-gold: var(--gold); --color-goldfill: var(--gold-fill); --color-goldtint: var(--gold-tint);
+  --color-bad: var(--bad); --color-badtint: var(--bad-tint);
+  --font-sans: 'Alegreya Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-head: 'Alegreya', Georgia, serif;
+  --font-jawi: 'Noto Naskh Arabic', 'Geeza Pro', 'Traditional Arabic', serif;
+  --font-klasik: 'Scheherazade New', 'Noto Naskh Arabic', serif;
+}
+
+@layer base {
+  * { min-width: 0; }
+  html { scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17.5px/1.5 var(--font-sans); overflow-x: clip; font-feature-settings: 'lnum'; }
+  h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+  h1 { font-size: clamp(1.85rem, 1.4rem + 2vw, 2.6rem); font-weight: 800; }
+  h2 { font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem); }
+  h3 { font-size: 1.2rem; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--gold-fill); outline-offset: 2px; }
+  input, textarea, select { font-size: 17px; }
+}
+
+@layer components {
+  /* Arabic script needs a tall line box: marks above and dots below must never be clipped. */
+  .jawi { font-family: var(--font-jawi); direction: rtl; unicode-bidi: isolate; line-height: 1.9; font-size: 1.12em; }
+  .klasik { font-family: var(--font-klasik); font-size: 1.3em; line-height: 1.95; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 46px; padding: .5rem 1.15rem; border-radius: 12px; font-weight: 700; line-height: 1.2; text-decoration: none; text-align: center; transition: background-color .15s, transform .1s; }
+  .btn:active:not(:disabled) { transform: translateY(1px); }
+  .btn:disabled { opacity: .45; }
+  .btn-main { background: var(--brand-fill); color: #fff; }
+  .btn-main:hover:not(:disabled) { background: light-dark(#084b38, #1d8b6c); }
+  .btn-gold { background: var(--gold-fill); color: #2b2005; }
+  .btn-gold:hover:not(:disabled) { background: #e6c06a; }
+  .btn-soft { background: var(--tint); color: var(--brand); }
+  .btn-line { box-shadow: inset 0 0 0 1.5px var(--line); color: var(--ink); background: var(--paper); }
+  .btn-line:hover:not(:disabled), .btn-soft:hover:not(:disabled) { background: var(--sunk); }
+  .icon-btn { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; flex: none; }
+  .card { background: var(--paper); border-radius: 18px; padding: 1.15rem; box-shadow: 0 0 0 1px var(--line); }
+  .chip { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 44px; padding: .3rem .95rem; border-radius: 99px; background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--line); font-weight: 500; line-height: 1.2; }
+  .chip[aria-pressed='true'], .chip[aria-selected='true'] { background: var(--brand-fill); color: #fff; box-shadow: none; }
+  .field-in { width: 100%; min-height: 50px; border-radius: 12px; background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--line); padding: .6rem .9rem; color: var(--ink); }
+  .tap { border-radius: 14px; background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--line); transition: background-color .12s; }
+  .tap:hover:not(:disabled) { background: var(--tint); }
+  .wrap { width: 100%; max-width: 1080px; margin-inline: auto; padding-inline: 16px; }
+  .prose p + p { margin-top: .6rem; }
+  /* Papan cantik: the carved eave board of a Malay house, used once per page under the emerald field. */
+  .cantik { height: 22px; background: var(--field); --m: radial-gradient(circle at 50% 0, #000 11px, transparent 11.6px); -webkit-mask: var(--m) 0 4px / 24px 22px repeat-x, linear-gradient(#000 0 0) 0 0 / 100% 5px no-repeat; mask: var(--m) 0 4px / 24px 22px repeat-x, linear-gradient(#000 0 0) 0 0 / 100% 5px no-repeat; }
+  .lattice { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' fill='none' stroke='%23fdf7e6' stroke-opacity='.075' stroke-width='1.2'%3E%3Cpath d='M22 22h28v28H22zM36 16.2 55.8 36 36 55.8 16.2 36zM36 0v16.2M36 55.8V72M0 36h16.2M55.8 36H72'/%3E%3C/svg%3E"); }
+}
+
+@keyframes naik { from { opacity: 0; transform: translateY(8px); } }
+@keyframes goyang { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@keyframes lukis { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+@keyframes muncul { from { opacity: 0; } to { opacity: 1; } }
+@keyframes khatam { from { transform: scale(.4) rotate(-45deg); opacity: 0; } }
+.masuk { animation: naik .22s ease-out; }
+.salah { animation: goyang .18s 2; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

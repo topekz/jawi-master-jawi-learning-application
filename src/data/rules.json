@@ -1,0 +1,363 @@
+[
+{
+"id": "arah",
+"ref": "2.1",
+"tajuk": "Kanan ke kiri",
+"ringkas": "Jawi ditulis dan dibaca dari kanan ke kiri.",
+"mudah": "Mulakan di sebelah kanan kertas dan bergerak ke kiri. Jawi juga tiada huruf besar atau kecil.",
+"lanjut": "Tulisan Jawi tidak membezakan huruf besar dan kecil, tetapi bentuk huruf berubah mengikut kedudukannya dalam rangkaian.",
+"contoh": [
+"buku",
+"saya"
+]
+},
+{
+"id": "sambung",
+"ref": "3.2 hingga 3.6",
+"tajuk": "Tiga kelompok sambungan",
+"ringkas": "Sembilan huruf (ا ة د ذ ر ز و ۏ ى) tidak menyambung ke huruf selepasnya.",
+"mudah": "Kebanyakan huruf berpegangan tangan di kiri dan kanan. Sembilan huruf ini hanya memegang tangan kawan di sebelah kanannya.",
+"lanjut": "Kelompok A menyambung dengan huruf Kelompok B sebelumnya sahaja. Kelompok B menyambung di kedua-dua belah. Kelompok C (ء) tidak bersambung.",
+"contoh": [
+"dada",
+"rumah",
+"sembahyang"
+]
+},
+{
+"id": "nya",
+"ref": "3.1",
+"tajuk": "Titik huruf nya",
+"ringkas": "ڽ bertitik tiga di atas apabila tunggal atau di akhir, dan di bawah apabila di awal atau tengah.",
+"mudah": "Titik nya boleh berpindah! Di hujung kata titiknya di atas, di permulaan kata titiknya di bawah.",
+"lanjut": "Carta bentuk huruf Pedoman menunjukkan bentuk awal dan tengah nya dengan tiga titik di bawah. Aksara digitalnya tetap satu, iaitu ڽ; fon yang mengubah bentuknya.",
+"contoh": [
+"nyamuk",
+"banyak",
+"tanya"
+]
+},
+{
+"id": "vokal-a",
+"ref": "4.2",
+"tajuk": "Bila [a] ditulis dengan alif",
+"ringkas": "[a] ditulis dengan alif dalam suku kata terbuka, dan tidak ditulis dalam suku kata tertutup.",
+"mudah": "Kalau suku kata berakhir dengan bunyi a, tulis alif. Kalau ada konsonan yang menutupnya, seperti 'tam', alif tidak perlu.",
+"lanjut": "Alif melambangkan [a] yang membuka suku kata atau berada pada suku kata praakhir terbuka. Dalam suku kata tertutup, [a] tidak dilambangkan.",
+"contoh": [
+"anak",
+"makan",
+"tanah"
+]
+},
+{
+"id": "vokal-iu",
+"ref": "4.3, 4.4, 4.6, 4.7",
+"tajuk": "Vokal i, é, o dan u",
+"ringkas": "i dan é ditulis dengan ي; o dan u ditulis dengan و. Di awal kata, alif ditambah di hadapan: اي dan او.",
+"mudah": "Ya untuk i dan é. Wau untuk o dan u. Kalau perkataan BERMULA dengan bunyi itu, letak alif dahulu.",
+"lanjut": "Alif di awal berfungsi sebagai dudukan vokal. Oleh sebab ي mewakili [i] dan [é], dan و mewakili [u] dan [o], pembaca membezakannya melalui konteks.",
+"contoh": [
+"ikan",
+"ular",
+"kaki",
+"bola"
+]
+},
+{
+"id": "pepet",
+"ref": "4.5",
+"tajuk": "E pepet biasanya hilang",
+"ringkas": "e pepet ditulis dengan alif di awal kata, tidak ditulis di tengah, dan ditulis dengan ى di hujung.",
+"mudah": "Bunyi e yang lemah seperti dalam 'emak' dan 'besar' bersifat pemalu. Di tengah perkataan ia bersembunyi.",
+"lanjut": "e pepet: ا di awal kata, sifar di tengah kata, ى dalam suku kata akhir terbuka seperti metode. Bandingkan dengan é taling yang ditulis ي.",
+"contoh": [
+"empat",
+"besar",
+"metode"
+]
+},
+{
+"id": "diftong",
+"ref": "5.1 hingga 5.3",
+"tajuk": "Diftong ai, au dan oi",
+"ringkas": "Di tengah atau hujung kata: ai = اي, au = او, oi = وي.",
+"mudah": "Dua bunyi yang meluncur bersama ditulis dengan dua huruf: alif-ya, alif-wau atau wau-ya.",
+"lanjut": "Alif dimasukkan untuk mengurangkan homograf. Dahulu سري boleh dibaca seri atau serai; kini serai dieja سراي.",
+"contoh": [
+"pantai",
+"pulau",
+"kerbau",
+"sekoi"
+]
+},
+{
+"id": "hamzah",
+"ref": "3.9, 3.10, 3.12",
+"tajuk": "Hamzah memisahkan dua vokal",
+"ringkas": "Dalam kata seperti laut dan naik, hamzah ء diletakkan antara dua vokal.",
+"mudah": "Apabila dua vokal bertembung di tengah kata, hamzah berdiri di tengah supaya bunyinya tidak bercampur: la-ut, na-ik.",
+"lanjut": "Pola KVVK dengan urutan ai, au dan ui memerlukan hamzah pemisah: ناءيق, لاءوت, بوءيه. Bandingkan dengan diftong akhir yang tiada hamzah: ڤولاو.",
+"contoh": [
+"laut",
+"naik",
+"air",
+"daun"
+]
+},
+{
+"id": "qaf",
+"ref": "6.3, 12.4",
+"tajuk": "Qaf atau kaf di hujung kata",
+"ringkas": "Bunyi k di hujung kata Melayu jati ditulis ق. Kata serapan Inggeris/Eropah menggunakan ک.",
+"mudah": "adik, duduk, pokok: k di hujung ditulis dengan qaf. Tetapi klinik dan politik datang dari luar, jadi guna kaf.",
+"lanjut": "Hentian glotis akhir dalam kata jati dilambangkan dengan qaf. Ejaan lama menggunakan qaf, kaf atau hamzah secara bercampur.",
+"contoh": [
+"adik",
+"pokok",
+"klinik",
+"politik"
+]
+},
+{
+"id": "darlung",
+"ref": "8.2",
+"tajuk": "Kaedah Dal-Ra-Lam-Wau-Nga",
+"ringkas": "Dalam pola a–a, alif akhir ditulis hanya jika suku akhir bermula dengan د ر ل و ڠ.",
+"mudah": "da, ra, la, wa, nga: lima suku kata istimewa yang mahu alif di hujung. Contohnya dada = دادا. Yang lain tidak: mata = مات.",
+"lanjut": "Bagi KVKV dengan kedua-dua vokal [a], alif ditulis pada kedua-dua suku kata jika konsonan suku akhir ialah dal, ra, lam, wau atau nga. Jika tidak, alif hanya pada suku praakhir. Kata berakhir -rama ialah kekecualian (Catatan 1).",
+"contoh": [
+"dada",
+"kepala",
+"mata",
+"saya",
+"bapa"
+]
+},
+{
+"id": "kaga",
+"ref": "8.3, 8.6, 8.7",
+"tajuk": "Hukum Ka-Ga",
+"ringkas": "Selepas ک atau ݢ, bunyi [a] di hujung kata tidak ditulis.",
+"mudah": "Kalau perkataan berakhir dengan -ka atau -ga, berhenti pada kaf atau ga. Tidak perlu alif: tiga = تيݢ.",
+"lanjut": "Terpakai pada KVKV dan KVKKV. Kekecualian: jika suku praakhir mengandungi e pepet, alif ditulis, seperti teka = تکا.",
+"contoh": [
+"suka",
+"tiga",
+"muka",
+"tangga"
+]
+},
+{
+"id": "pepet-akhir",
+"ref": "8.4",
+"tajuk": "Selepas e pepet, vokal akhir ditulis",
+"ringkas": "Jika suku praakhir ialah e pepet, semua vokal akhir terbuka ditulis, termasuk [a] selepas ka dan ga.",
+"mudah": "Kerana e sudah bersembunyi, vokal akhir mesti muncul. Kalau tidak, susah hendak dibaca!",
+"lanjut": "KVKV dengan praakhir pepet mewajibkan alif, wau atau ya pada suku kata akhir: تکا, بلي, بکو.",
+"contoh": [
+"teka",
+"peta",
+"beli",
+"beku"
+]
+},
+{
+"id": "akhir-a",
+"ref": "8.5, 8.6",
+"tajuk": "Alif di hujung kata",
+"ringkas": "Jika suku sebelumnya bukan a, alif akhir ditulis: bola بولا, bunga بوڠا.",
+"mudah": "Kalau vokal pertama ialah i, u, o atau é, bunyi a di hujung mendapat alif, kecuali selepas ka dan ga.",
+"lanjut": "Huruf vokal digunakan pada kedua-dua suku kata terbuka selain pola a–a dan suku akhir ka/ga.",
+"contoh": [
+"bola",
+"bunga",
+"kereta",
+"meja"
+]
+},
+{
+"id": "suku-awal",
+"ref": "9.3",
+"tajuk": "Alif tidak ditulis di suku kata awal",
+"ringkas": "Dalam kata Melayu tiga suku kata atau lebih, [a] pada suku kata pertama biasanya tidak ditulis.",
+"mudah": "Kata panjang berjimat huruf: sahaja ditulis سهاج, bukan ساهاج.",
+"lanjut": "Kekecualian: akronim (tadika), kata gabungan lama (malapetaka) dan kata serapan Eropah (fanatik) mengekalkan alif.",
+"contoh": [
+"sahaja",
+"dahulu",
+"bahagia"
+]
+},
+{
+"id": "lazim",
+"ref": "10",
+"tajuk": "Ejaan lazim yang perlu diingat",
+"ringkas": "Beberapa kata biasa dikecualikan daripada aturan: ada, apa, ini, itu, dari, pada, kepada, kita, lima, maka, jika.",
+"mudah": "Perkataan ini kawan lama kita. Ejaannya pendek dan tidak ikut aturan. Hafal sahaja!",
+"lanjut": "Bahagian 10 Pedoman menyenaraikan kata yang mengekalkan ejaan tradisi. Contohnya اد (ada) dan bukan ادا walaupun suku akhirnya bermula dengan dal.",
+"contoh": [
+"ada",
+"apa",
+"ini",
+"itu",
+"dari",
+"lima"
+]
+},
+{
+"id": "arab",
+"ref": "11.1 hingga 11.6",
+"tajuk": "Kata serapan Arab",
+"ringkas": "Pada umumnya dieja seperti dalam bahasa Arab: masjid مسجد, ilmu علمو.",
+"mudah": "Banyak perkataan agama dan ilmu dipinjam daripada bahasa Arab. Ejaan asalnya dikekalkan, jadi huruf seperti ص ع ح muncul.",
+"lanjut": "Istilah khusus mengekalkan ejaan asal. Kata umum yang telah terserap boleh mengikut ejaan kata jati (sabun سابون). Huruf vokal kadangkala ditambah untuk mengelakkan kekeliruan (fikir فيکير).",
+"contoh": [
+"masjid",
+"solat",
+"hukum",
+"waktu",
+"fikir"
+]
+},
+{
+"id": "tamarbutah",
+"ref": "6.4",
+"tajuk": "Ta marbutah",
+"ringkas": "ة di hujung kata serapan Arab dibaca [t] atau [h]; ada juga kata Arab yang dieja dengan ت biasa.",
+"mudah": "Ta simpul kelihatan seperti ha yang memakai dua titik. Kadang-kadang dibaca t (zakat), kadang-kadang h (surah).",
+"lanjut": "Bandingkan surat سورت dengan surah سورة: bunyi hampir sama, ejaan berbeza makna.",
+"contoh": [
+"zakat",
+"surah",
+"adat",
+"surat"
+]
+},
+{
+"id": "inggeris",
+"ref": "12.1 hingga 12.5, 6.2",
+"tajuk": "Kata serapan Inggeris",
+"ringkas": "Dieja mengikut sebutan Melayu; v ditulis ۏ, k akhir ditulis ک.",
+"mudah": "Sebut dahulu dalam bahasa Melayu, kemudian tulis bunyinya. Huruf v ada huruf sendiri: ۏ.",
+"lanjut": "Gugus konsonan dirangkaikan tanpa vokal sisipan: klinik کلينيک, skrip سکريڤ. Alif pada suku kata awal dikekalkan.",
+"contoh": [
+"video",
+"klinik",
+"universiti",
+"televisyen"
+]
+},
+{
+"id": "awalan",
+"ref": "13.2 hingga 13.7",
+"tajuk": "Awalan dirangkaikan",
+"ringkas": "Semua awalan ditulis serangkai. Selepas di-, ke- dan se-, alif awal kata dasar mendapat hamzah: أ.",
+"mudah": "Awalan melekat pada perkataan. Kalau perkataan bermula dengan alif, alif itu memakai topi hamzah: seorang = سأورڠ.",
+"lanjut": "Aturan hamzah terpakai pada di-, se- dan ke-. Awalan meN- dan peN- mengikut morfofonemik biasa.",
+"contoh": [
+"diambil",
+"seorang",
+"keempat",
+"membaca",
+"berlari"
+]
+},
+{
+"id": "sendi",
+"ref": "14.1",
+"tajuk": "Kata sendi di dan ke",
+"ringkas": "Dalam Rumi di dan ke ditulis terpisah, tetapi dalam Jawi dirangkaikan dengan kata selepasnya.",
+"mudah": "Rumi: di sini. Jawi: دسيني. Rapat, tanpa ruang!",
+"lanjut": "Jika kata yang mengikutinya bermula dengan alif, hamzah dibubuh di atas alif: di atas دأتس, ke atas کأتس.",
+"contoh": [
+"di sini",
+"di atas",
+"ke sekolah"
+]
+},
+{
+"id": "akhiran-an",
+"ref": "13.10",
+"tajuk": "Tiga cara menulis -an",
+"ringkas": "Selepas u/o: ان. Selepas a: ءن. Selepas yang lain: ن.",
+"mudah": "Lihat bunyi terakhir kata dasar. u → alif-nun. a → hamzah-nun. Lain-lain → nun sahaja.",
+"lanjut": "Kata dasar yang berakhir [a] tanpa alif mesti ditambah alif dahulu: baca باچ → bacaan باچاءن.",
+"contoh": [
+"batuan",
+"bacaan",
+"makanan",
+"minuman"
+]
+},
+{
+"id": "akhiran-i",
+"ref": "13.11",
+"tajuk": "Menulis akhiran -i",
+"ringkas": "Selepas a atau u: ءي. Selepas yang lain: ي.",
+"mudah": "Kalau kata dasar habis dengan a atau u, letak hamzah sebelum ya.",
+"lanjut": "Seperti -an, kata dasar tanpa alif akhir perlu ditambah alif dahulu: suka سوک → sukai سوکاءي.",
+"contoh": [
+"sukai",
+"lalui",
+"hargai"
+]
+},
+{
+"id": "gantinama",
+"ref": "15.1, 16.1",
+"tajuk": "-ku, -mu, -nya, -lah dan -kah",
+"ringkas": "Semua ditulis serangkai: کو, مو, ڽ, له, که.",
+"mudah": "Bahagian kecil ini melekat pada kata sebelumnya. nya cukup satu huruf sahaja: ڽ.",
+"lanjut": "Kata ganti singkat dan partikel dirangkaikan terus. pun ditulis terpisah apabila bermaksud 'juga'.",
+"contoh": [
+"rumahku",
+"rumahmu",
+"rumahnya",
+"apakah"
+]
+},
+{
+"id": "ulang",
+"ref": "17.1, 17.2",
+"tajuk": "Kata ulang dan angka ٢",
+"ringkas": "Kata ulang penuh ditulis dengan angka ٢. Jika bahagiannya berubah, guna sempang.",
+"mudah": "Malas tulis dua kali? Letak angka dua Arab: buku-buku = بوکو٢.",
+"lanjut": "Kata ulang semu juga menggunakan ٢ (kura-kura). Kata ulang berimbuhan dan berentak menggunakan sempang: برهاتي-هاتي.",
+"contoh": [
+"jalan-jalan",
+"undang-undang",
+"lama-lama",
+"berhati-hati"
+]
+},
+{
+"id": "gabungan",
+"ref": "18.1, 18.5",
+"tajuk": "Kata majmuk",
+"ringkas": "Ikut Rumi: yang terpisah ditulis terpisah, yang mantap serangkai ditulis serangkai.",
+"mudah": "Kalau dalam Rumi ia satu perkataan, dalam Jawi pun satu perkataan.",
+"lanjut": "Bentuk mantap mengekalkan alif setiap unsurnya: matahari ماتاهاري, setiausaha ستياءوسها.",
+"contoh": [
+"matahari",
+"tanggungjawab",
+"kerjasama",
+"setiausaha"
+]
+},
+{
+"id": "homograf",
+"ref": "8.17",
+"tajuk": "Alif pembeza",
+"ringkas": "Alif ditambah pada suku tertutup untuk membezakan pasangan seperti lantik لانتيق dan lentik لنتيق.",
+"mudah": "Dua perkataan kembar mengelirukan? Yang berbunyi a diberi alif supaya kita dapat membezakannya.",
+"lanjut": "Dahulu kedua-duanya dieja sama. Aturan 8.17 khusus untuk pasangan homograf, bukan aturan umum bagi suku tertutup.",
+"contoh": [
+"lantik",
+"lentik",
+"kampung",
+"sandi",
+"sendi"
+]
+}
+]

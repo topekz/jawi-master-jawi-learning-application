@@ -1,0 +1,506 @@
+[
+{
+"c": "ا",
+"nama": "alif",
+"audio": "h:alif",
+"rumi": "a",
+"asal": "arab",
+"nota": "Huruf vokal. Juga menjadi \"rumah\" bagi bunyi e, i, o dan u di awal kata.",
+"kelompok": "A",
+"contoh": [
+"ayam",
+"api",
+"mata"
+]
+},
+{
+"c": "ب",
+"nama": "ba",
+"audio": "h:ba",
+"rumi": "b",
+"asal": "arab",
+"nota": "Satu titik di bawah.",
+"kelompok": "B",
+"contoh": [
+"batu",
+"bola",
+"rambut"
+]
+},
+{
+"c": "ت",
+"nama": "ta",
+"audio": "h:ta",
+"rumi": "t",
+"asal": "arab",
+"nota": "Dua titik di atas. Fikirkan dua mata yang memandang ke atas.",
+"kelompok": "B",
+"contoh": [
+"tangan",
+"batu",
+"empat"
+]
+},
+{
+"c": "ة",
+"nama": "ta marbutah",
+"audio": "h:ta-marbutah",
+"rumi": "t / h",
+"asal": "arab",
+"nota": "Ta simpul. Hanya di hujung kata serapan Arab, dibaca [t] atau [h].",
+"kelompok": "A",
+"contoh": [
+"adat",
+"surah",
+"zakat"
+]
+},
+{
+"c": "ث",
+"nama": "sa [tha]",
+"audio": "h:sa",
+"rumi": "s (th)",
+"asal": "arab",
+"nota": "Tiga titik di atas. Hanya dalam kata serapan Arab.",
+"kelompok": "B",
+"contoh": [
+"hadis",
+"warisan"
+]
+},
+{
+"c": "ج",
+"nama": "jim",
+"audio": "h:jim",
+"rumi": "j",
+"asal": "arab",
+"nota": "Satu titik di dalam perut huruf.",
+"kelompok": "B",
+"contoh": [
+"jalan",
+"baju",
+"gajah"
+]
+},
+{
+"c": "چ",
+"nama": "ca",
+"audio": "h:ca",
+"rumi": "c",
+"asal": "melayu",
+"nota": "Huruf tambahan Melayu: jim dengan TIGA titik. Bunyinya seperti \"cawan\".",
+"kelompok": "B",
+"contoh": [
+"cawan",
+"kucing",
+"baca"
+]
+},
+{
+"c": "ح",
+"nama": "ha [pedas]",
+"audio": "h:ha",
+"rumi": "h",
+"asal": "arab",
+"nota": "Tiada titik. Untuk kata serapan Arab seperti hukum.",
+"kelompok": "B",
+"contoh": [
+"huruf",
+"hakim"
+]
+},
+{
+"c": "خ",
+"nama": "kha",
+"audio": "h:kho",
+"rumi": "kh",
+"asal": "arab",
+"nota": "Satu titik di atas. Bunyi kh seperti khabar.",
+"kelompok": "B",
+"contoh": [
+"khabar",
+"akhir"
+]
+},
+{
+"c": "د",
+"nama": "dal",
+"audio": "h:dal",
+"rumi": "d",
+"asal": "arab",
+"nota": "Tiada titik. Tidak menyambung ke huruf selepasnya.",
+"kelompok": "A",
+"contoh": [
+"dua",
+"duduk",
+"adab"
+]
+},
+{
+"c": "ذ",
+"nama": "zal",
+"audio": "h:zal",
+"rumi": "z (dh)",
+"asal": "arab",
+"nota": "Dal dengan satu titik di atas.",
+"kelompok": "A",
+"contoh": [
+"izin",
+"azan"
+]
+},
+{
+"c": "ر",
+"nama": "ra",
+"audio": "h:ro",
+"rumi": "r",
+"asal": "arab",
+"nota": "Tiada titik. Melengkung turun ke bawah garisan.",
+"kelompok": "A",
+"contoh": [
+"rumah",
+"merah",
+"telur"
+]
+},
+{
+"c": "ز",
+"nama": "zai",
+"audio": "h:zai",
+"rumi": "z",
+"asal": "arab",
+"nota": "Ra dengan satu titik di atas.",
+"kelompok": "A",
+"contoh": [
+"zaman",
+"zakat"
+]
+},
+{
+"c": "س",
+"nama": "sin",
+"audio": "h:sin",
+"rumi": "s",
+"asal": "arab",
+"nota": "Tiga gigi kecil, tiada titik.",
+"kelompok": "B",
+"contoh": [
+"susu",
+"nasi",
+"bas"
+]
+},
+{
+"c": "ش",
+"nama": "syin",
+"audio": "h:syin",
+"rumi": "sy",
+"asal": "arab",
+"nota": "Sin dengan tiga titik di atas. Bunyi sy seperti syarikat.",
+"kelompok": "B",
+"contoh": [
+"syarikat",
+"mesyuarat"
+]
+},
+{
+"c": "ص",
+"nama": "sad",
+"audio": "h:sod",
+"rumi": "s",
+"asal": "arab",
+"nota": "Bunyi s tebal dalam kata serapan Arab.",
+"kelompok": "B",
+"contoh": [
+"solat",
+"sabar",
+"khas"
+]
+},
+{
+"c": "ض",
+"nama": "dad",
+"audio": "h:dod",
+"rumi": "d",
+"asal": "arab",
+"nota": "Sad dengan satu titik di atas.",
+"kelompok": "B",
+"contoh": [
+"fardu",
+"wuduk"
+]
+},
+{
+"c": "ط",
+"nama": "ta [to]",
+"audio": "h:to",
+"rumi": "t",
+"asal": "arab",
+"nota": "Bunyi t tebal dalam kata serapan Arab.",
+"kelompok": "B",
+"contoh": [
+"taat",
+"tabiat"
+]
+},
+{
+"c": "ظ",
+"nama": "za [zo]",
+"audio": "h:zo",
+"rumi": "z",
+"asal": "arab",
+"nota": "Ta tebal dengan satu titik di atas.",
+"kelompok": "B",
+"contoh": [
+"zalim",
+"zohor"
+]
+},
+{
+"c": "ع",
+"nama": "ain",
+"audio": "h:ain",
+"rumi": "a, i, u / k",
+"asal": "arab",
+"nota": "Bunyi dari kerongkong. Dalam kata serapan Arab seperti ilmu.",
+"kelompok": "B",
+"contoh": [
+"ilmu",
+"doa",
+"adat"
+]
+},
+{
+"c": "غ",
+"nama": "ghain",
+"audio": "h:ghain",
+"rumi": "gh",
+"asal": "arab",
+"nota": "Ain dengan satu titik di atas.",
+"kelompok": "B",
+"contoh": [
+"maghrib"
+]
+},
+{
+"c": "ڠ",
+"nama": "nga",
+"audio": "h:nga",
+"rumi": "ng",
+"asal": "melayu",
+"nota": "Huruf tambahan Melayu: ain dengan TIGA titik. SATU huruf Jawi untuk DUA huruf Rumi: ng.",
+"kelompok": "B",
+"contoh": [
+"bunga",
+"tangan",
+"kambing"
+]
+},
+{
+"c": "ف",
+"nama": "fa",
+"audio": "h:fa",
+"rumi": "f",
+"asal": "arab",
+"nota": "Satu titik di atas.",
+"kelompok": "B",
+"contoh": [
+"fikir",
+"huruf"
+]
+},
+{
+"c": "ڤ",
+"nama": "pa",
+"audio": "h:pa",
+"rumi": "p",
+"asal": "melayu",
+"nota": "Huruf tambahan Melayu: fa dengan TIGA titik. Bunyinya seperti \"padi\".",
+"kelompok": "B",
+"contoh": [
+"pokok",
+"api",
+"lampu"
+]
+},
+{
+"c": "ق",
+"nama": "qaf",
+"audio": "h:qaf",
+"rumi": "k / q",
+"asal": "arab",
+"nota": "Dua titik di atas. Di hujung kata Melayu jati, bunyi k ditulis dengan qaf.",
+"kelompok": "B",
+"contoh": [
+"adik",
+"pokok",
+"naik"
+]
+},
+{
+"c": "ک",
+"nama": "kaf",
+"audio": "h:kaf",
+"rumi": "k",
+"asal": "arab",
+"nota": "Tiada titik dalam ejaan Jawi. Digunakan di awal dan tengah kata, serta di hujung kata serapan.",
+"kelompok": "B",
+"contoh": [
+"kaki",
+"buku",
+"coklat"
+]
+},
+{
+"c": "ݢ",
+"nama": "ga",
+"audio": "h:ga",
+"rumi": "g",
+"asal": "melayu",
+"nota": "Huruf tambahan Melayu: kaf dengan SATU titik di atas. Dalam teks lain anda mungkin melihat گ (huruf Parsi), tetapi ejaan Jawi DBP menggunakan ݢ.",
+"kelompok": "B",
+"contoh": [
+"gigi",
+"tiga",
+"gula"
+]
+},
+{
+"c": "ل",
+"nama": "lam",
+"audio": "h:lam",
+"rumi": "l",
+"asal": "arab",
+"nota": "Seperti mata kail. Naik tinggi dan melengkung di bawah garisan.",
+"kelompok": "B",
+"contoh": [
+"lampu",
+"bola",
+"kapal"
+]
+},
+{
+"c": "م",
+"nama": "mim",
+"audio": "h:mim",
+"rumi": "m",
+"asal": "arab",
+"nota": "Kepala bulat kecil dengan ekor turun.",
+"kelompok": "B",
+"contoh": [
+"mata",
+"lampu",
+"malam"
+]
+},
+{
+"c": "ن",
+"nama": "nun",
+"audio": "h:nun",
+"rumi": "n",
+"asal": "arab",
+"nota": "Mangkuk dalam dengan satu titik di atas.",
+"kelompok": "B",
+"contoh": [
+"nasi",
+"tanah",
+"ikan"
+]
+},
+{
+"c": "و",
+"nama": "wau",
+"audio": "h:wau",
+"rumi": "w, u, o",
+"asal": "arab",
+"nota": "Konsonan [w], dan juga huruf vokal bagi bunyi u dan o.",
+"kelompok": "A",
+"contoh": [
+"warna",
+"buku",
+"bola"
+]
+},
+{
+"c": "ۏ",
+"nama": "va",
+"audio": "h:va",
+"rumi": "v",
+"asal": "melayu",
+"nota": "Huruf tambahan Melayu: wau dengan satu titik di atas. Untuk kata serapan seperti video.",
+"kelompok": "A",
+"contoh": [
+"video",
+"universiti"
+]
+},
+{
+"c": "ه",
+"nama": "ha",
+"audio": "h:ha",
+"rumi": "h",
+"asal": "arab",
+"nota": "Berubah bentuk paling banyak: ه di hujung, ﻫ di awal, ﻬ di tengah.",
+"kelompok": "B",
+"contoh": [
+"hari",
+"bahu",
+"rumah"
+]
+},
+{
+"c": "ء",
+"nama": "hamzah",
+"audio": "h:hamzah",
+"rumi": "k / hentian",
+"asal": "arab",
+"nota": "Tidak menyambung dengan mana-mana huruf. Memisahkan dua vokal, seperti laut.",
+"kelompok": "C",
+"contoh": [
+"laut",
+"air",
+"daun"
+]
+},
+{
+"c": "ي",
+"nama": "ya",
+"audio": "h:ya",
+"rumi": "y, i, é",
+"asal": "arab",
+"nota": "Dua titik di bawah. Konsonan [y], dan juga vokal i serta é taling.",
+"kelompok": "B",
+"contoh": [
+"ikan",
+"kaki",
+"ayam"
+]
+},
+{
+"c": "ى",
+"nama": "ye",
+"audio": "h:ye",
+"rumi": "e (pepet akhir)",
+"asal": "arab",
+"nota": "Ya TANPA titik. Untuk bunyi [e] pepet di hujung kata seperti metode, dan kata Arab seperti fatwa.",
+"kelompok": "A",
+"contoh": [
+"metode",
+"fatwa"
+]
+},
+{
+"c": "ڽ",
+"nama": "nya",
+"audio": "h:nya",
+"rumi": "ny",
+"asal": "melayu",
+"nota": "Huruf tambahan Melayu: tiga titik di ATAS apabila tunggal atau di hujung, tetapi di BAWAH (ڽـ) apabila di awal atau tengah kata.",
+"kelompok": "B",
+"contoh": [
+"nyamuk",
+"banyak",
+"tanya"
+]
+}
+]

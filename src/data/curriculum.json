@@ -1,0 +1,3721 @@
+{
+"levels": [
+{
+"n": 1,
+"tajuk": "Mengenal Huruf Jawi",
+"ikon": "ا",
+"ringkas": "37 huruf, nama, bunyi dan bentuknya"
+},
+{
+"n": 2,
+"tajuk": "Bentuk dan Sambungan Huruf",
+"ikon": "بـ",
+"ringkas": "Bagaimana huruf berpegangan tangan"
+},
+{
+"n": 3,
+"tajuk": "Baris dan Sebutan",
+"ikon": "بَ",
+"ringkas": "Vokal, diftong dan bunyi"
+},
+{
+"n": 4,
+"tajuk": "Membina Suku Kata",
+"ikon": "با",
+"ringkas": "Daripada ba-bi-bu kepada kata panjang"
+},
+{
+"n": 5,
+"tajuk": "Membaca Perkataan",
+"ikon": "بوکو",
+"ringkas": "177 perkataan dalam 13 kategori"
+},
+{
+"n": 6,
+"tajuk": "Ayat dan Perenggan",
+"ikon": "؟",
+"ringkas": "Ayat, dialog, cerita, berita dan pantun"
+},
+{
+"n": 7,
+"tajuk": "Tatabahasa dan Ejaan",
+"ikon": "ق",
+"ringkas": "Peraturan ejaan DBP dan sebabnya"
+},
+{
+"n": 8,
+"tajuk": "Penguasaan Lanjutan",
+"ikon": "قلم",
+"ringkas": "Teks klasik, imlak dan karangan"
+}
+],
+"lessons": [
+{
+"id": "1-1",
+"level": 1,
+"tajuk": "Arah tulisan dan lima huruf pertama",
+"matlamat": "Mengenal ا ب ت ث ج",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Jawi dibaca dari kanan ke kiri. Sentuh setiap huruf untuk mendengar namanya dan melihat cara ia ditulis."
+},
+{
+"t": "letters",
+"x": [
+"ا",
+"ب",
+"ت",
+"ث",
+"ج"
+]
+},
+{
+"t": "tip",
+"x": "ب ت ث mempunyai badan yang sama. Kira titiknya: satu di bawah, dua di atas, tiga di atas."
+},
+{
+"t": "rule",
+"x": "arah"
+},
+{
+"t": "trace",
+"x": [
+"ا",
+"ب",
+"ت",
+"ث",
+"ج"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"ا",
+"ب",
+"ت",
+"ث",
+"ج"
+],
+"n": 8
+}
+},
+{
+"id": "1-2",
+"level": 1,
+"tajuk": "Keluarga jim",
+"matlamat": "Membezakan ج چ ح خ",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Empat huruf ini berkongsi satu badan. Yang berubah hanyalah titiknya."
+},
+{
+"t": "letters",
+"x": [
+"ج",
+"چ",
+"ح",
+"خ"
+]
+},
+{
+"t": "tip",
+"x": "چ ialah huruf Melayu pertama kita. Ingat: Ca Ceria Cukup Tiga titik."
+},
+{
+"t": "tip",
+"x": "ح langsung tiada titik, dan خ bertitik di atas."
+},
+{
+"t": "trace",
+"x": [
+"ج",
+"چ",
+"ح",
+"خ"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"ج",
+"چ",
+"ح",
+"خ"
+],
+"n": 8
+}
+},
+{
+"id": "1-3",
+"level": 1,
+"tajuk": "Huruf yang tidak berpaut ke kiri",
+"matlamat": "Mengenal د ذ ر ز و",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Kelima-lima huruf ini tidak menyambung ke huruf selepasnya. Kita akan melihat sebabnya di Tahap 2."
+},
+{
+"t": "letters",
+"x": [
+"د",
+"ذ",
+"ر",
+"ز",
+"و"
+]
+},
+{
+"t": "tip",
+"x": "د duduk di atas garisan dan bersudut. ر meluncur turun ke bawah garisan."
+},
+{
+"t": "trace",
+"x": [
+"د",
+"ذ",
+"ر",
+"ز",
+"و"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"د",
+"ذ",
+"ر",
+"ز",
+"و"
+],
+"n": 8
+}
+},
+{
+"id": "1-4",
+"level": 1,
+"tajuk": "Gigi dan perut",
+"matlamat": "Mengenal س ش ص ض",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "س dan ش mempunyai gigi kecil. ص dan ض mempunyai perut bujur."
+},
+{
+"t": "letters",
+"x": [
+"س",
+"ش",
+"ص",
+"ض"
+]
+},
+{
+"t": "tip",
+"x": "ش = س + tiga titik. ض = ص + satu titik."
+},
+{
+"t": "trace",
+"x": [
+"س",
+"ش",
+"ص",
+"ض"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"س",
+"ش",
+"ص",
+"ض"
+],
+"n": 8
+}
+},
+{
+"id": "1-5",
+"level": 1,
+"tajuk": "Huruf tebal dan huruf kerongkong",
+"matlamat": "Mengenal ط ظ ع غ ڠ",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "ط dan ظ biasanya muncul dalam kata serapan Arab. ڠ pula ada di mana-mana dalam bahasa Melayu."
+},
+{
+"t": "letters",
+"x": [
+"ط",
+"ظ",
+"ع",
+"غ",
+"ڠ"
+]
+},
+{
+"t": "tip",
+"x": "Dua huruf Rumi \"ng\" hanya perlu SATU huruf Jawi: ڠ."
+},
+{
+"t": "trace",
+"x": [
+"ط",
+"ظ",
+"ع",
+"غ",
+"ڠ"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"ط",
+"ظ",
+"ع",
+"غ",
+"ڠ"
+],
+"n": 8
+}
+},
+{
+"id": "1-6",
+"level": 1,
+"tajuk": "Fa, pa dan qaf",
+"matlamat": "Membezakan ف ڤ ق",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Kepala bulat yang sama, tetapi titik dan ekornya berlainan."
+},
+{
+"t": "letters",
+"x": [
+"ف",
+"ڤ",
+"ق"
+]
+},
+{
+"t": "tip",
+"x": "ف satu titik, ق dua titik, ڤ tiga titik. Perut ق lebih dalam daripada ف."
+},
+{
+"t": "compare",
+"x": [
+[
+"ف",
+"ڤ",
+"fa: satu titik, bunyi f",
+"pa: tiga titik, bunyi p"
+],
+[
+"ف",
+"ق",
+"fa: ekor mendatar",
+"qaf: ekor dalam seperti mangkuk"
+]
+]
+},
+{
+"t": "trace",
+"x": [
+"ف",
+"ڤ",
+"ق"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"ف",
+"ڤ",
+"ق"
+],
+"n": 8
+}
+},
+{
+"id": "1-7",
+"level": 1,
+"tajuk": "Kaf, ga dan lam",
+"matlamat": "Membezakan ک ݢ ل",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Dalam Jawi, kaf ditulis ک tanpa titik atau tanda di dalamnya. Tambah satu titik di atas dan ia menjadi ga."
+},
+{
+"t": "letters",
+"x": [
+"ک",
+"ݢ",
+"ل"
+]
+},
+{
+"t": "tip",
+"x": "گ dengan dua garis ialah huruf Parsi. Dalam ejaan Jawi Malaysia, ga ditulis ݢ."
+},
+{
+"t": "compare",
+"x": [
+[
+"ک",
+"ݢ",
+"kaf: bunyi k",
+"ga: bunyi g"
+]
+]
+},
+{
+"t": "trace",
+"x": [
+"ک",
+"ݢ",
+"ل"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"ک",
+"ݢ",
+"ل"
+],
+"n": 8
+}
+},
+{
+"id": "1-8",
+"level": 1,
+"tajuk": "Mim, nun, va dan ha",
+"matlamat": "Mengenal م ن ۏ ه ة",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "ه ialah juara menyamar kerana bentuknya banyak berubah. ة ialah ha yang memakai dua titik."
+},
+{
+"t": "letters",
+"x": [
+"م",
+"ن",
+"ۏ",
+"ه",
+"ة"
+]
+},
+{
+"t": "tip",
+"x": "ۏ = و + satu titik. Digunakan untuk kata seperti video."
+},
+{
+"t": "trace",
+"x": [
+"م",
+"ن",
+"ۏ",
+"ه",
+"ة"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"م",
+"ن",
+"ۏ",
+"ه",
+"ة"
+],
+"n": 8
+}
+},
+{
+"id": "1-9",
+"level": 1,
+"tajuk": "Ya, ye, nya dan hamzah",
+"matlamat": "Membezakan ي ى ڽ ء",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "ي bertitik dua. ى tidak bertitik. Kecil, tetapi sangat penting!"
+},
+{
+"t": "letters",
+"x": [
+"ي",
+"ى",
+"ڽ",
+"ء"
+]
+},
+{
+"t": "tip",
+"x": "ڽ: di hujung kata titiknya di atas, tetapi di awal dan tengah kata titiknya berpindah ke bawah."
+},
+{
+"t": "compare",
+"x": [
+[
+"ي",
+"ى",
+"ya: bunyi y, i, é",
+"ye: e pepet di hujung kata"
+],
+[
+"ن",
+"ڽ",
+"nun: satu titik",
+"nya: tiga titik"
+]
+]
+},
+{
+"t": "rule",
+"x": "nya"
+},
+{
+"t": "trace",
+"x": [
+"ي",
+"ى",
+"ڽ",
+"ء"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf"
+],
+"letters": [
+"ي",
+"ى",
+"ڽ",
+"ء"
+],
+"n": 8
+}
+},
+{
+"id": "1-10",
+"level": 1,
+"tajuk": "Enam huruf tambahan Melayu",
+"matlamat": "Menguasai چ ڠ ڤ ݢ ۏ ڽ",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Abjad Arab tidak mempunyai bunyi ca, nga, pa, ga, va dan nya. Orang Melayu menambah titik pada huruf sedia ada, dan lahirlah enam huruf ini."
+},
+{
+"t": "compare",
+"x": [
+[
+"ج",
+"چ",
+"jim",
+"ca"
+],
+[
+"ع",
+"ڠ",
+"ain",
+"nga"
+],
+[
+"ف",
+"ڤ",
+"fa",
+"pa"
+],
+[
+"ک",
+"ݢ",
+"kaf",
+"ga"
+],
+[
+"و",
+"ۏ",
+"wau",
+"va"
+],
+[
+"ن",
+"ڽ",
+"nun",
+"nya"
+]
+]
+},
+{
+"t": "letters",
+"x": [
+"چ",
+"ڠ",
+"ڤ",
+"ݢ",
+"ۏ",
+"ڽ"
+]
+},
+{
+"t": "words",
+"x": [
+"cawan",
+"bunga",
+"pokok",
+"gigi",
+"video",
+"nyamuk"
+]
+}
+],
+"quiz": {
+"types": [
+"huruf-nama",
+"nama-huruf",
+"padan-huruf",
+"dengar-huruf",
+"huruf-dalam-kata"
+],
+"letters": [
+"چ",
+"ڠ",
+"ڤ",
+"ݢ",
+"ۏ",
+"ڽ",
+"ج",
+"ع",
+"ف",
+"ک",
+"و",
+"ن"
+],
+"n": 10
+}
+},
+{
+"id": "2-1",
+"level": 2,
+"tajuk": "Empat bentuk satu huruf",
+"matlamat": "Mengenal bentuk tunggal, awal, tengah dan akhir",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Huruf Jawi berubah bentuk mengikut tempat duduknya. Badannya dipendekkan supaya boleh berpegangan tangan, tetapi titiknya kekal."
+},
+{
+"t": "forms",
+"x": [
+"ب",
+"ج",
+"س",
+"م"
+]
+},
+{
+"t": "tip",
+"x": "Untuk mengecam huruf yang bersambung, cari titiknya dahulu."
+},
+{
+"t": "join",
+"x": [
+"besar",
+"masjid"
+]
+}
+],
+"quiz": {
+"types": [
+"bentuk",
+"bentuk-cari",
+"padan-bentuk"
+],
+"letters": [
+"ب",
+"ج",
+"س",
+"م",
+"ت",
+"ن",
+"ل",
+"ف"
+],
+"n": 8
+}
+},
+{
+"id": "2-2",
+"level": 2,
+"tajuk": "Kelompok B: menyambung di kedua-dua belah",
+"matlamat": "Mengenal huruf yang bersambung kiri dan kanan",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Kebanyakan huruf tergolong dalam Kelompok B. Huruf ini menyambung dengan huruf sebelum dan selepasnya."
+},
+{
+"t": "forms",
+"x": [
+"ت",
+"چ",
+"ش",
+"ڠ",
+"ڤ",
+"ک"
+]
+},
+{
+"t": "join",
+"x": [
+"sembahyang",
+"pinggan",
+"kambing"
+]
+}
+],
+"quiz": {
+"types": [
+"bentuk",
+"bentuk-cari",
+"sambung-ya"
+],
+"letters": [
+"ت",
+"چ",
+"ش",
+"ڠ",
+"ڤ",
+"ک",
+"ݢ",
+"ي",
+"ڽ"
+],
+"n": 8
+}
+},
+{
+"id": "2-3",
+"level": 2,
+"tajuk": "Kelompok A: berhenti di kiri",
+"matlamat": "Mengenal sembilan huruf yang tidak menyambung ke kiri",
+"min": 5,
+"blocks": [
+{
+"t": "rule",
+"x": "sambung"
+},
+{
+"t": "forms",
+"x": [
+"ا",
+"د",
+"ر",
+"و"
+]
+},
+{
+"t": "join",
+"x": [
+"dada",
+"rumah",
+"kereta",
+"sudu"
+]
+},
+{
+"t": "tip",
+"x": "Selepas huruf Kelompok A, huruf berikutnya bermula semula dengan bentuk awal atau tunggal."
+}
+],
+"quiz": {
+"types": [
+"sambung-ya",
+"pecah",
+"bentuk"
+],
+"letters": [
+"ا",
+"د",
+"ذ",
+"ر",
+"ز",
+"و",
+"ۏ",
+"ب",
+"س",
+"م"
+],
+"words": [
+"dada",
+"rumah",
+"kereta",
+"sudu",
+"baju",
+"roti"
+],
+"n": 9
+}
+},
+{
+"id": "2-4",
+"level": 2,
+"tajuk": "Hamzah yang menyendiri",
+"matlamat": "Memahami Kelompok C",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Kelompok C hanya ada satu ahli: ء. Ia tidak memegang tangan sesiapa."
+},
+{
+"t": "join",
+"x": [
+"laut",
+"daun",
+"naik"
+]
+},
+{
+"t": "words",
+"x": [
+"laut",
+"daun",
+"air"
+]
+}
+],
+"quiz": {
+"types": [
+"sambung-ya",
+"pecah",
+"susun-kata"
+],
+"letters": [
+"ء",
+"ا",
+"و",
+"ب",
+"ن"
+],
+"words": [
+"laut",
+"daun",
+"air",
+"naik",
+"baik"
+],
+"n": 8
+}
+},
+{
+"id": "2-5",
+"level": 2,
+"tajuk": "Huruf yang pandai menyamar",
+"matlamat": "Mengenal bentuk ع ه ک م ي ڽ",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Sesetengah huruf berubah banyak apabila bersambung. Bandingkan keempat-empat bentuknya."
+},
+{
+"t": "forms",
+"x": [
+"ع",
+"ه",
+"ک",
+"م",
+"ي",
+"ڽ"
+]
+},
+{
+"t": "tip",
+"x": "ع di tengah kelihatan seperti segi tiga kecil. ه di tengah kelihatan seperti angka lapan."
+},
+{
+"t": "join",
+"x": [
+"nyamuk",
+"banyak",
+"bahu",
+"ilmu"
+]
+}
+],
+"quiz": {
+"types": [
+"bentuk",
+"bentuk-cari",
+"padan-bentuk"
+],
+"letters": [
+"ع",
+"ه",
+"ک",
+"م",
+"ي",
+"ڽ",
+"غ",
+"ڠ"
+],
+"n": 9
+}
+},
+{
+"id": "2-6",
+"level": 2,
+"tajuk": "Daripada huruf kepada perkataan",
+"matlamat": "Menyambung huruf dan mengelak kesilapan biasa",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Sekarang bina perkataan sebenar. Perhatikan di mana rangkaian terputus."
+},
+{
+"t": "join",
+"x": [
+"sekolah",
+"burung",
+"guru",
+"kucing",
+"bintang"
+]
+},
+{
+"t": "mistakes",
+"x": [
+[
+"Menyambung ر atau و ke huruf selepasnya",
+"روم + ه",
+"رومه",
+"ر dan و tidak pernah menyambung ke kiri."
+],
+[
+"Menulis semua huruf terpisah",
+"ب و ک و",
+"بوکو",
+"ب menyambung kepada و, dan ک menyambung kepada و."
+],
+[
+"Menulis lam dan alif secara berasingan",
+"ل ا",
+"لا",
+"Lam diikuti alif membentuk ligatur khas: لا."
+]
+]
+}
+],
+"quiz": {
+"types": [
+"pecah",
+"susun-kata",
+"sambung-ya"
+],
+"letters": [
+"ر",
+"و",
+"د",
+"ا",
+"ب",
+"ک"
+],
+"words": [
+"sekolah",
+"burung",
+"guru",
+"kucing",
+"bintang",
+"bola",
+"lampu"
+],
+"n": 10
+}
+},
+{
+"id": "3-1",
+"level": 3,
+"tajuk": "Tiga baris asas",
+"matlamat": "Mengenal fathah, kasrah dan dammah",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Dalam tulisan Arab, vokal pendek ditunjukkan dengan tanda kecil yang dipanggil baris. Anda akan menemuinya dalam al-Quran dan kitab."
+},
+{
+"t": "baris",
+"x": [
+[
+"بَ",
+"fathah",
+"baris di atas: bunyi a",
+"k:ba"
+],
+[
+"بِ",
+"kasrah",
+"baris di bawah: bunyi i",
+"k:bi"
+],
+[
+"بُ",
+"dammah",
+"baris di depan: bunyi u",
+"k:bu"
+]
+]
+},
+{
+"t": "syl",
+"x": [
+"b",
+"t",
+"s",
+"m"
+]
+},
+{
+"t": "tip",
+"x": "Ejaan Jawi moden biasanya TIDAK menggunakan baris. Kita belajar baris supaya dapat membandingkan kedua-dua sistem."
+}
+],
+"quiz": {
+"types": [
+"baris",
+"dengar-suku"
+],
+"cons": [
+"b",
+"t",
+"s",
+"m",
+"n",
+"l",
+"k"
+],
+"n": 8
+}
+},
+{
+"id": "3-2",
+"level": 3,
+"tajuk": "Sukun, syaddah dan tanwin",
+"matlamat": "Mengenal tanda baris yang lain",
+"min": 5,
+"blocks": [
+{
+"t": "baris",
+"x": [
+[
+"بْ",
+"sukun",
+"tiada vokal, konsonan mati",
+""
+],
+[
+"بّ",
+"syaddah",
+"bunyi digandakan",
+""
+],
+[
+"بً",
+"tanwin fathah",
+"bunyi -an",
+""
+],
+[
+"بٍ",
+"tanwin kasrah",
+"bunyi -in",
+""
+],
+[
+"بٌ",
+"tanwin dammah",
+"bunyi -un",
+""
+]
+]
+},
+{
+"t": "p",
+"x": "Tanda ini penting untuk teks Arab. Dalam kata Melayu seperti رمبوتن (rambutan), bunyi -an ditulis dengan huruf ن, bukan tanwin."
+}
+],
+"quiz": {
+"types": [
+"baris-nama"
+],
+"cons": [
+"b",
+"t",
+"s",
+"m"
+],
+"n": 8
+}
+},
+{
+"id": "3-3",
+"level": 3,
+"tajuk": "Vokal dalam Jawi: alif, wau dan ya",
+"matlamat": "Menggunakan huruf sebagai vokal",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Jawi tidak bergantung pada baris. Ia menggunakan huruf penuh: ا untuk a, ي untuk i dan é, و untuk u dan o."
+},
+{
+"t": "syl",
+"x": [
+"b",
+"k",
+"l",
+"s"
+]
+},
+{
+"t": "rule",
+"x": "vokal-iu"
+},
+{
+"t": "words",
+"x": [
+"kaki",
+"buku",
+"bola",
+"topi"
+]
+},
+{
+"t": "tip",
+"x": "Bandingkan: baris Arab بِ berbunyi pendek [bi]. Dalam Jawi, suku kata bi ditulis بي dengan huruf ya."
+}
+],
+"quiz": {
+"types": [
+"dengar-suku",
+"isi-kosong",
+"jawi-rumi"
+],
+"cons": [
+"b",
+"k",
+"l",
+"s",
+"m",
+"n"
+],
+"words": [
+"kaki",
+"buku",
+"bola",
+"topi",
+"biru",
+"guru",
+"padi",
+"susu"
+],
+"n": 9
+}
+},
+{
+"id": "3-4",
+"level": 3,
+"tajuk": "Bila bunyi a ditulis",
+"matlamat": "Suku kata terbuka dan tertutup",
+"min": 5,
+"blocks": [
+{
+"t": "rule",
+"x": "vokal-a"
+},
+{
+"t": "why",
+"x": [
+"makan",
+"tangan",
+"mata"
+]
+},
+{
+"t": "words",
+"x": [
+"makan",
+"malam",
+"tangan",
+"bantal"
+]
+}
+],
+"quiz": {
+"types": [
+"isi-kosong",
+"ejaan-betul",
+"rumi-jawi"
+],
+"words": [
+"makan",
+"malam",
+"tangan",
+"bantal",
+"padang",
+"kapal",
+"ayam",
+"langit",
+"garam",
+"taman"
+],
+"n": 9
+}
+},
+{
+"id": "3-5",
+"level": 3,
+"tajuk": "E pepet dan é taling",
+"matlamat": "Membezakan dua bunyi e",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Sebut \"emas\" dan \"meja\". Bunyi e dalam emas lemah (pepet). Bunyi e dalam meja jelas (taling)."
+},
+{
+"t": "words",
+"x": [
+"semut",
+"meja",
+"nenek",
+"merah"
+]
+},
+{
+"t": "rule",
+"x": "pepet"
+},
+{
+"t": "why",
+"x": [
+"semut",
+"meja"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"isi-kosong",
+"pepet-taling"
+],
+"words": [
+"semut",
+"meja",
+"nenek",
+"merah",
+"kerusi",
+"telur",
+"monyet",
+"beg",
+"empat",
+"enam"
+],
+"n": 9
+}
+},
+{
+"id": "3-6",
+"level": 3,
+"tajuk": "Diftong dan hamzah",
+"matlamat": "Membaca ai, au dan dua vokal yang bertembung",
+"min": 5,
+"blocks": [
+{
+"t": "rule",
+"x": "diftong"
+},
+{
+"t": "words",
+"x": [
+"pantai",
+"pulau",
+"kerbau",
+"pandai"
+]
+},
+{
+"t": "rule",
+"x": "hamzah"
+},
+{
+"t": "words",
+"x": [
+"laut",
+"daun",
+"naik",
+"baik"
+]
+},
+{
+"t": "compare2",
+"x": [
+[
+"pulau",
+"ڤولاو",
+"diftong di hujung: tiada hamzah"
+],
+[
+"laut",
+"لاءوت",
+"dua suku kata la-ut: ada hamzah"
+]
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"jawi-rumi",
+"rumi-jawi",
+"isi-kosong"
+],
+"words": [
+"pantai",
+"pulau",
+"kerbau",
+"pandai",
+"laut",
+"daun",
+"naik",
+"baik",
+"harimau",
+"hijau",
+"sungai",
+"air"
+],
+"n": 10
+}
+},
+{
+"id": "4-1",
+"level": 4,
+"tajuk": "Suku kata terbuka: ba, bi, bu",
+"matlamat": "Menggabungkan konsonan dan vokal",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Konsonan + huruf vokal = suku kata terbuka. Sentuh setiap petak untuk mendengarnya."
+},
+{
+"t": "syl",
+"x": [
+"b",
+"c",
+"d",
+"j",
+"k"
+]
+},
+{
+"t": "build",
+"x": [
+"ba",
+"ci",
+"du",
+"ja",
+"ku"
+]
+}
+],
+"quiz": {
+"types": [
+"dengar-suku",
+"suku-jawi"
+],
+"cons": [
+"b",
+"c",
+"d",
+"j",
+"k"
+],
+"n": 10
+}
+},
+{
+"id": "4-2",
+"level": 4,
+"tajuk": "Suku kata dengan huruf Melayu",
+"matlamat": "Membaca nga, nya, pa, ga dan ca",
+"min": 5,
+"blocks": [
+{
+"t": "syl",
+"x": [
+"ng",
+"ny",
+"p",
+"g",
+"c"
+]
+},
+{
+"t": "build",
+"x": [
+"nga",
+"nyi",
+"pu",
+"gi",
+"cu"
+]
+},
+{
+"t": "words",
+"x": [
+"gigi",
+"padi",
+"nyanyi",
+"nganga"
+]
+}
+],
+"quiz": {
+"types": [
+"dengar-suku",
+"suku-jawi",
+"jawi-rumi"
+],
+"cons": [
+"ng",
+"ny",
+"p",
+"g",
+"c"
+],
+"words": [
+"gigi",
+"padi",
+"nyanyi",
+"nganga",
+"gula",
+"cucu"
+],
+"n": 10
+}
+},
+{
+"id": "4-3",
+"level": 4,
+"tajuk": "Dua suku kata terbuka",
+"matlamat": "Membaca kata seperti bu-ku",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Cantumkan dua suku kata terbuka: bu + ku = buku."
+},
+{
+"t": "words",
+"x": [
+"buku",
+"kuku",
+"susu",
+"kaki",
+"guru",
+"baju"
+]
+},
+{
+"t": "why",
+"x": [
+"baju",
+"bola"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-suku",
+"jawi-rumi",
+"susun-kata",
+"dengar-kata"
+],
+"words": [
+"buku",
+"susu",
+"kaki",
+"guru",
+"baju",
+"batu",
+"kuda",
+"sudu",
+"bumi",
+"padi",
+"lagu",
+"jari"
+],
+"n": 10
+}
+},
+{
+"id": "4-4",
+"level": 4,
+"tajuk": "Suku kata tertutup",
+"matlamat": "Membaca kata yang berakhir dengan konsonan",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Suku kata tertutup berakhir dengan konsonan: ma-kan, ku-cing. Bunyi a di dalamnya tidak ditulis."
+},
+{
+"t": "words",
+"x": [
+"makan",
+"kucing",
+"burung",
+"bulan",
+"tidur"
+]
+},
+{
+"t": "why",
+"x": [
+"bulan",
+"kucing"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-suku",
+"jawi-rumi",
+"isi-kosong",
+"dengar-kata"
+],
+"words": [
+"makan",
+"kucing",
+"burung",
+"bulan",
+"tidur",
+"minum",
+"hidung",
+"pisang",
+"kunci",
+"lampu",
+"bintang",
+"kambing"
+],
+"n": 10
+}
+},
+{
+"id": "4-5",
+"level": 4,
+"tajuk": "Pola campuran",
+"matlamat": "Membaca kata dengan suku tertutup di tengah",
+"min": 5,
+"blocks": [
+{
+"t": "words",
+"x": [
+"lampu",
+"pintu",
+"bantal",
+"tingkap",
+"gunung",
+"rambut"
+]
+},
+{
+"t": "why",
+"x": [
+"pintu",
+"tingkap"
+]
+},
+{
+"t": "join",
+"x": [
+"lembu",
+"pinggan"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-suku",
+"susun-kata",
+"rumi-jawi",
+"jawi-rumi"
+],
+"words": [
+"lampu",
+"pintu",
+"bantal",
+"tingkap",
+"gunung",
+"rambut",
+"lembu",
+"pinggan",
+"kambing",
+"bunga",
+"langit",
+"tangan"
+],
+"n": 10
+}
+},
+{
+"id": "4-6",
+"level": 4,
+"tajuk": "Tiga suku kata dan lebih",
+"matlamat": "Membaca kata panjang",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Untuk kata panjang, baca satu suku kata demi satu: ke-la-pa, se-ko-lah."
+},
+{
+"t": "words",
+"x": [
+"kelapa",
+"kepala",
+"sekolah",
+"telinga",
+"cempaka",
+"negara"
+]
+},
+{
+"t": "rule",
+"x": "suku-awal"
+},
+{
+"t": "why",
+"x": [
+"telinga",
+"sahaja"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-suku",
+"jawi-rumi",
+"rumi-jawi",
+"ejaan-betul"
+],
+"words": [
+"kelapa",
+"kepala",
+"sekolah",
+"telinga",
+"cempaka",
+"negara",
+"kerusi",
+"kereta",
+"harimau",
+"cerita",
+"keluarga",
+"sahaja"
+],
+"n": 10
+}
+},
+{
+"id": "5-1",
+"level": 5,
+"tajuk": "Keluarga",
+"matlamat": "Membaca dan mengeja 14 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "keluarga"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"ibu",
+"bapa",
+"abang",
+"kakak",
+"adik",
+"datuk",
+"nenek",
+"anak",
+"cucu",
+"bayi",
+"saudara",
+"keluarga",
+"suami",
+"isteri"
+],
+"n": 12
+}
+},
+{
+"id": "5-2",
+"level": 5,
+"tajuk": "Makanan",
+"matlamat": "Membaca dan mengeja 15 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "makanan"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"nasi",
+"roti",
+"ikan",
+"sayur",
+"telur",
+"gula",
+"garam",
+"susu",
+"kopi",
+"buah",
+"pisang",
+"kelapa",
+"durian",
+"kuih",
+"air"
+],
+"n": 12
+}
+},
+{
+"id": "5-3",
+"level": 5,
+"tajuk": "Haiwan",
+"matlamat": "Membaca dan mengeja 15 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "haiwan"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"kucing",
+"ayam",
+"itik",
+"lembu",
+"kambing",
+"kuda",
+"gajah",
+"monyet",
+"ular",
+"burung",
+"buaya",
+"semut",
+"nyamuk",
+"harimau",
+"arnab"
+],
+"n": 12
+}
+},
+{
+"id": "5-4",
+"level": 5,
+"tajuk": "Sekolah",
+"matlamat": "Membaca dan mengeja 14 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "sekolah"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"buku",
+"guru",
+"murid",
+"sekolah",
+"pen",
+"meja",
+"kerusi",
+"kelas",
+"pensel",
+"kertas",
+"beg",
+"huruf",
+"pelajaran",
+"ilmu"
+],
+"n": 12
+}
+},
+{
+"id": "5-5",
+"level": 5,
+"tajuk": "Nombor",
+"matlamat": "Membaca dan mengeja 14 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "nombor"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"satu",
+"dua",
+"tiga",
+"empat",
+"lima",
+"enam",
+"tujuh",
+"lapan",
+"sembilan",
+"sepuluh",
+"sebelas",
+"kosong",
+"seratus",
+"seribu"
+],
+"n": 12
+}
+},
+{
+"id": "5-6",
+"level": 5,
+"tajuk": "Warna",
+"matlamat": "Membaca dan mengeja 12 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "warna"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"merah",
+"putih",
+"hitam",
+"kuning",
+"biru",
+"warna",
+"cerah",
+"gelap",
+"hijau",
+"ungu",
+"kelabu",
+"coklat"
+],
+"n": 12
+}
+},
+{
+"id": "5-7",
+"level": 5,
+"tajuk": "Barang Rumah",
+"matlamat": "Membaca dan mengeja 15 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "rumah"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"rumah",
+"pintu",
+"bilik",
+"dapur",
+"lampu",
+"katil",
+"bantal",
+"cawan",
+"sudu",
+"kunci",
+"tikar",
+"jam",
+"tingkap",
+"pinggan",
+"pisau"
+],
+"n": 12
+}
+},
+{
+"id": "5-8",
+"level": 5,
+"tajuk": "Anggota Badan",
+"matlamat": "Membaca dan mengeja 15 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "badan"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"mata",
+"hidung",
+"mulut",
+"gigi",
+"tangan",
+"kaki",
+"rambut",
+"jari",
+"perut",
+"lutut",
+"dada",
+"lidah",
+"kepala",
+"telinga",
+"bahu"
+],
+"n": 12
+}
+},
+{
+"id": "5-9",
+"level": 5,
+"tajuk": "Alam",
+"matlamat": "Membaca dan mengeja 15 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "alam"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"bulan",
+"bintang",
+"langit",
+"bumi",
+"gunung",
+"hutan",
+"hujan",
+"angin",
+"pokok",
+"bunga",
+"batu",
+"laut",
+"sungai",
+"daun",
+"matahari"
+],
+"n": 12
+}
+},
+{
+"id": "5-10",
+"level": 5,
+"tajuk": "Pengangkutan",
+"matlamat": "Membaca dan mengeja 10 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "kenderaan"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"kereta",
+"bas",
+"lori",
+"kapal",
+"jalan",
+"laju",
+"basikal",
+"perahu",
+"teksi",
+"motosikal"
+],
+"n": 12
+}
+},
+{
+"id": "5-11",
+"level": 5,
+"tajuk": "Agama",
+"matlamat": "Membaca dan mengeja 11 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "agama"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"surau",
+"puasa",
+"agama",
+"tuhan",
+"sembahyang",
+"masjid",
+"solat",
+"doa",
+"zakat",
+"kitab",
+"adab"
+],
+"n": 12
+}
+},
+{
+"id": "5-12",
+"level": 5,
+"tajuk": "Aktiviti Harian",
+"matlamat": "Membaca dan mengeja 14 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "aktiviti"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"makan",
+"minum",
+"tidur",
+"mandi",
+"baca",
+"tulis",
+"masak",
+"basuh",
+"duduk",
+"pergi",
+"datang",
+"jalan-jalan",
+"main",
+"belajar"
+],
+"n": 12
+}
+},
+{
+"id": "5-13",
+"level": 5,
+"tajuk": "Tempat Kerja",
+"matlamat": "Membaca dan mengeja 13 perkataan",
+"min": 8,
+"blocks": [
+{
+"t": "cat",
+"x": "kerja"
+}
+],
+"quiz": {
+"types": [
+"jawi-maksud",
+"rumi-jawi",
+"jawi-rumi",
+"dengar-kata",
+"padan-kata",
+"susun-kata",
+"taip-jawi",
+"taip-rumi"
+],
+"words": [
+"kerja",
+"gaji",
+"kilang",
+"pejabat",
+"majikan",
+"pekerja",
+"petani",
+"nelayan",
+"doktor",
+"polis",
+"kedai",
+"surat",
+"mesyuarat"
+],
+"n": 12
+}
+},
+{
+"id": "6-1",
+"level": 6,
+"tajuk": "Ayat mudah",
+"matlamat": "Membaca ayat pendek",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Baca dari kanan ke kiri, satu perkataan demi satu. Sembunyikan Rumi apabila anda sudah yakin."
+},
+{
+"t": "sents",
+"x": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-ayat",
+"ayat-rumi",
+"dengar-ayat",
+"isi-ayat"
+],
+"sents": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s06",
+"s07",
+"s08"
+],
+"n": 8
+}
+},
+{
+"id": "6-2",
+"level": 6,
+"tajuk": "Kata sendi di dan ke",
+"matlamat": "Membaca di dan ke yang dirangkaikan",
+"min": 5,
+"blocks": [
+{
+"t": "rule",
+"x": "sendi"
+},
+{
+"t": "sents",
+"x": [
+"s06",
+"s08",
+"s12",
+"s16",
+"s24"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-frasa",
+"susun-ayat",
+"ayat-rumi"
+],
+"sents": [
+"s06",
+"s08",
+"s12",
+"s16",
+"s24"
+],
+"frasa": [
+"di sini",
+"di atas",
+"di rumah",
+"ke sekolah",
+"ke pasar",
+"di dapur",
+"ke laut",
+"di sungai"
+],
+"n": 8
+}
+},
+{
+"id": "6-3",
+"level": 6,
+"tajuk": "Soalan",
+"matlamat": "Membaca ayat tanya",
+"min": 5,
+"blocks": [
+{
+"t": "p",
+"x": "Tanda soal Jawi menghadap ke arah lain: ؟ Tanda koma juga terbalik: ،"
+},
+{
+"t": "sents",
+"x": [
+"s15",
+"s16",
+"s17",
+"s18",
+"s19",
+"s20"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-ayat",
+"ayat-rumi",
+"dengar-ayat",
+"isi-ayat"
+],
+"sents": [
+"s15",
+"s16",
+"s17",
+"s18",
+"s19",
+"s20"
+],
+"n": 8
+}
+},
+{
+"id": "6-4",
+"level": 6,
+"tajuk": "Arahan",
+"matlamat": "Membaca arahan dan tanda",
+"min": 5,
+"blocks": [
+{
+"t": "sents",
+"x": [
+"s21",
+"s22",
+"s23",
+"s24",
+"s25",
+"s26"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-ayat",
+"ayat-rumi",
+"dengar-ayat",
+"isi-ayat"
+],
+"sents": [
+"s21",
+"s22",
+"s23",
+"s24",
+"s25",
+"s26"
+],
+"n": 8
+}
+},
+{
+"id": "6-5",
+"level": 6,
+"tajuk": "Ayat majmuk",
+"matlamat": "Membaca ayat dengan dan, tetapi, kerana, jika",
+"min": 5,
+"blocks": [
+{
+"t": "sents",
+"x": [
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-ayat",
+"ayat-rumi",
+"dengar-ayat",
+"isi-ayat"
+],
+"sents": [
+"s09",
+"s10",
+"s11",
+"s12",
+"s13",
+"s14"
+],
+"n": 8
+}
+},
+{
+"id": "6-6",
+"level": 6,
+"tajuk": "Cerita: Kucing Siti",
+"matlamat": "Membaca cerita pendek pertama",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p1"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p1",
+"n": 7
+}
+},
+{
+"id": "6-7",
+"level": 6,
+"tajuk": "Dialog: Di Pasar",
+"matlamat": "Membaca perbualan",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p2"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p2",
+"n": 7
+}
+},
+{
+"id": "6-8",
+"level": 6,
+"tajuk": "Cerita: Semut dan Burung",
+"matlamat": "Membaca cerita teladan",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p3"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p3",
+"n": 7
+}
+},
+{
+"id": "6-9",
+"level": 6,
+"tajuk": "Berita: Sungai Kampung",
+"matlamat": "Membaca gaya akhbar",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p4"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p4",
+"n": 7
+}
+},
+{
+"id": "6-10",
+"level": 6,
+"tajuk": "Pantun Budi",
+"matlamat": "Membaca puisi tradisional",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p5"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p5",
+"n": 7
+}
+},
+{
+"id": "6-11",
+"level": 6,
+"tajuk": "Peribahasa Melayu",
+"matlamat": "Membaca ungkapan tradisional",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p6"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p6",
+"n": 7
+}
+},
+{
+"id": "7-1",
+"level": 7,
+"tajuk": "Kaedah Dal-Ra-Lam-Wau-Nga",
+"matlamat": "Memilih sama ada alif ditulis dalam pola a–a",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "darlung"
+},
+{
+"t": "why",
+"x": [
+"dada",
+"mata",
+"bara"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"dada",
+"bara",
+"pala",
+"sawa",
+"nganga",
+"saya",
+"rasa",
+"baja",
+"tanya",
+"mata",
+"bapa",
+"nama",
+"cara",
+"kata",
+"kepala",
+"negara"
+],
+"rules": [
+"darlung"
+],
+"n": 10
+}
+},
+{
+"id": "7-2",
+"level": 7,
+"tajuk": "Hukum Ka-Ga",
+"matlamat": "Menulis kata yang berakhir -ka dan -ga",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "kaga"
+},
+{
+"t": "why",
+"x": [
+"suka",
+"tiga",
+"tangga"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"suka",
+"luka",
+"muka",
+"tiga",
+"duga",
+"raga",
+"tangga",
+"bangga",
+"jingga",
+"harga",
+"rangka",
+"cempaka",
+"telaga",
+"keluarga"
+],
+"rules": [
+"kaga"
+],
+"n": 10
+}
+},
+{
+"id": "7-3",
+"level": 7,
+"tajuk": "Selepas e pepet",
+"matlamat": "Menulis vokal akhir selepas e pepet",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "pepet-akhir"
+},
+{
+"t": "why",
+"x": [
+"teka",
+"peta",
+"beli"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"teka",
+"peta",
+"beli",
+"kelu",
+"beku",
+"suka",
+"muka",
+"tepi",
+"perlu"
+],
+"rules": [
+"pepet-akhir"
+],
+"n": 10
+}
+},
+{
+"id": "7-4",
+"level": 7,
+"tajuk": "Alif di hujung kata",
+"matlamat": "Menulis a akhir selepas i, u, o dan é",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "akhir-a"
+},
+{
+"t": "why",
+"x": [
+"bola",
+"meja",
+"suka"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"bola",
+"bunga",
+"kereta",
+"meja",
+"kuda",
+"tiba",
+"roda",
+"kota",
+"lupa",
+"muda",
+"tiga",
+"luka"
+],
+"rules": [
+"akhir-a"
+],
+"n": 10
+}
+},
+{
+"id": "7-5",
+"level": 7,
+"tajuk": "Hamzah dalam kata Melayu",
+"matlamat": "Meletakkan hamzah antara dua vokal",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "hamzah"
+},
+{
+"t": "why",
+"x": [
+"laut",
+"kain",
+"pulau"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"laut",
+"daun",
+"naik",
+"baik",
+"air",
+"lain",
+"kain",
+"jauh",
+"buih",
+"kuih",
+"bau",
+"pulau",
+"pantai"
+],
+"rules": [
+"hamzah"
+],
+"n": 10
+}
+},
+{
+"id": "7-6",
+"level": 7,
+"tajuk": "Qaf atau kaf?",
+"matlamat": "Memilih huruf bagi bunyi k di hujung",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "qaf"
+},
+{
+"t": "why",
+"x": [
+"adik",
+"klinik"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"adik",
+"duduk",
+"pokok",
+"datuk",
+"nyamuk",
+"masak",
+"naik",
+"klinik",
+"politik",
+"anak",
+"bilik",
+"budak"
+],
+"rules": [
+"qaf"
+],
+"n": 10
+}
+},
+{
+"id": "7-7",
+"level": 7,
+"tajuk": "Kata serapan Arab",
+"matlamat": "Mengeja kata pinjaman Arab",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "arab"
+},
+{
+"t": "words",
+"x": [
+"masjid",
+"ilmu",
+"hukum",
+"waktu",
+"fikir",
+"sabar"
+]
+},
+{
+"t": "p",
+"x": "Pedoman 11.2 menyatakan kata umum yang sudah lama terserap boleh dieja seperti kata Melayu, contohnya sabun سابون dan kertas کرتس."
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"jawi-rumi",
+"huruf-asal",
+"peraturan"
+],
+"words": [
+"masjid",
+"solat",
+"doa",
+"waktu",
+"hukum",
+"ilmu",
+"huruf",
+"sabar",
+"syukur",
+"zaman",
+"maksud",
+"jawab",
+"khabar",
+"fikir",
+"taat",
+"wajib",
+"subuh"
+],
+"rules": [
+"arab"
+],
+"n": 10
+}
+},
+{
+"id": "7-8",
+"level": 7,
+"tajuk": "Ta marbutah",
+"matlamat": "Membezakan ة ت dan ه di hujung kata",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "tamarbutah"
+},
+{
+"t": "words",
+"x": [
+"zakat",
+"surah",
+"surat",
+"adat"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"jawi-rumi",
+"peraturan"
+],
+"words": [
+"zakat",
+"surah",
+"adat",
+"akibat",
+"tabiat",
+"musibat",
+"solat",
+"madrasah",
+"surat",
+"jumaat",
+"taat",
+"selamat",
+"sekolah"
+],
+"rules": [
+"tamarbutah"
+],
+"n": 10
+}
+},
+{
+"id": "7-9",
+"level": 7,
+"tajuk": "Kata serapan Inggeris",
+"matlamat": "Mengeja video, klinik dan universiti",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "inggeris"
+},
+{
+"t": "words",
+"x": [
+"video",
+"klinik",
+"universiti",
+"telefon"
+]
+},
+{
+"t": "why",
+"x": [
+"unit",
+"polis"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"isi-kosong",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"video",
+"klinik",
+"universiti",
+"televisyen",
+"telefon",
+"internet",
+"teknologi",
+"politik",
+"skrip",
+"unit",
+"doktor",
+"polis",
+"radio",
+"agenda"
+],
+"rules": [
+"inggeris"
+],
+"n": 10
+}
+},
+{
+"id": "7-10",
+"level": 7,
+"tajuk": "Awalan",
+"matlamat": "Merangkaikan di-, ke-, se-, ber- dan me-",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "awalan"
+},
+{
+"t": "affix",
+"x": [
+[
+"di",
+"ambil"
+],
+[
+"di",
+"baca"
+],
+[
+"se",
+"orang"
+],
+[
+"se",
+"buah"
+],
+[
+"ke",
+"empat"
+]
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"jawi-rumi",
+"imbuhan",
+"peraturan"
+],
+"words": [
+"diambil",
+"diajar",
+"dibaca",
+"seorang",
+"seekor",
+"sebuah",
+"keempat",
+"keenam",
+"membaca",
+"menulis",
+"berlari",
+"belajar",
+"memasak"
+],
+"rules": [
+"awalan"
+],
+"n": 10
+}
+},
+{
+"id": "7-11",
+"level": 7,
+"tajuk": "Akhiran -an",
+"matlamat": "Memilih ن, ان atau ءن",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "akhiran-an"
+},
+{
+"t": "affix",
+"x": [
+[
+"batu",
+"an"
+],
+[
+"baca",
+"an"
+],
+[
+"tulis",
+"an"
+],
+[
+"minum",
+"an"
+],
+[
+"guna",
+"an"
+]
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"imbuhan",
+"rumi-jawi",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"batuan",
+"bacaan",
+"makanan",
+"minuman",
+"tulisan",
+"keadaan",
+"persamaan",
+"perkataan",
+"penggunaan",
+"permohonan"
+],
+"rules": [
+"akhiran-an"
+],
+"n": 10
+}
+},
+{
+"id": "7-12",
+"level": 7,
+"tajuk": "Akhiran -i, -kan dan -nya",
+"matlamat": "Menambah akhiran yang betul",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "akhiran-i"
+},
+{
+"t": "affix",
+"x": [
+[
+"suka",
+"i"
+],
+[
+"lalu",
+"i"
+],
+[
+"rumah",
+"nya"
+],
+[
+"rumah",
+"ku"
+],
+[
+"baca",
+"lah"
+],
+[
+"baca",
+"kan"
+]
+]
+},
+{
+"t": "rule",
+"x": "gantinama"
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"imbuhan",
+"rumi-jawi",
+"taip-jawi",
+"peraturan"
+],
+"words": [
+"sukai",
+"lalui",
+"hargai",
+"mulai",
+"namai",
+"rumahku",
+"rumahmu",
+"rumahnya",
+"bacalah",
+"apakah"
+],
+"rules": [
+"akhiran-i"
+],
+"n": 10
+}
+},
+{
+"id": "7-13",
+"level": 7,
+"tajuk": "Kata ulang dan kata majmuk",
+"matlamat": "Menggunakan ٢ dan menulis kata gabungan",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "ulang"
+},
+{
+"t": "words",
+"x": [
+"jalan-jalan",
+"undang-undang",
+"berhati-hati"
+]
+},
+{
+"t": "rule",
+"x": "gabungan"
+},
+{
+"t": "words",
+"x": [
+"matahari",
+"setiausaha",
+"kerjasama"
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"jawi-rumi",
+"peraturan"
+],
+"words": [
+"jalan-jalan",
+"undang-undang",
+"lama-lama",
+"berhati-hati",
+"matahari",
+"tanggungjawab",
+"kerjasama",
+"setiausaha",
+"warganegara",
+"sukarela"
+],
+"rules": [
+"ulang"
+],
+"n": 10
+}
+},
+{
+"id": "7-14",
+"level": 7,
+"tajuk": "Ejaan lazim dan pasangan keliru",
+"matlamat": "Mengingat kekecualian dan homograf",
+"min": 7,
+"blocks": [
+{
+"t": "rule",
+"x": "lazim"
+},
+{
+"t": "words",
+"x": [
+"ada",
+"apa",
+"ini",
+"itu",
+"dari",
+"kita",
+"lima"
+]
+},
+{
+"t": "rule",
+"x": "homograf"
+},
+{
+"t": "compare2",
+"x": [
+[
+"lantik",
+"لانتيق",
+"ada alif: bunyi a"
+],
+[
+"lentik",
+"لنتيق",
+"tiada alif: bunyi e"
+],
+[
+"serai",
+"سراي",
+"diftong ai"
+],
+[
+"seri",
+"سري",
+"bunyi i"
+]
+]
+}
+],
+"quiz": {
+"types": [
+"ejaan-betul",
+"rumi-jawi",
+"jawi-rumi",
+"peraturan"
+],
+"words": [
+"ada",
+"apa",
+"ini",
+"itu",
+"dari",
+"pada",
+"kepada",
+"kita",
+"lima",
+"maka",
+"jika",
+"ia",
+"dia",
+"lantik",
+"lentik",
+"kampung",
+"kempung",
+"sandi",
+"sendi",
+"seri",
+"serai",
+"rayu",
+"rayau"
+],
+"rules": [
+"lazim"
+],
+"n": 12
+}
+},
+{
+"id": "8-1",
+"level": 8,
+"tajuk": "Ayat formal dan panjang",
+"matlamat": "Membaca laras rasmi",
+"min": 8,
+"blocks": [
+{
+"t": "sents",
+"x": [
+"s27",
+"s28",
+"s29",
+"s30",
+"s31",
+"s32"
+]
+}
+],
+"quiz": {
+"types": [
+"susun-ayat",
+"ayat-rumi",
+"dengar-ayat",
+"isi-ayat"
+],
+"sents": [
+"s27",
+"s28",
+"s29",
+"s30",
+"s31",
+"s32"
+],
+"n": 8
+}
+},
+{
+"id": "8-2",
+"level": 8,
+"tajuk": "Rencana: Warisan Tulisan Jawi",
+"matlamat": "Membaca petikan panjang",
+"min": 10,
+"blocks": [
+{
+"t": "passage",
+"x": "p7"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p7",
+"n": 8
+}
+},
+{
+"id": "8-3",
+"level": 8,
+"tajuk": "Surat rasmi",
+"matlamat": "Membaca dan menyusun surat rasmi",
+"min": 8,
+"blocks": [
+{
+"t": "passage",
+"x": "p8"
+},
+{
+"t": "tip",
+"x": "Surat rasmi Jawi disusun dari kanan: alamat pengirim, tarikh dan tandatangan mengikut arah kanan ke kiri."
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p8",
+"n": 7
+}
+},
+{
+"id": "8-4",
+"level": 8,
+"tajuk": "Cerita: Nelayan Tua",
+"matlamat": "Membaca cerita yang lebih panjang",
+"min": 10,
+"blocks": [
+{
+"t": "passage",
+"x": "p12"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p12",
+"n": 8
+}
+},
+{
+"id": "8-5",
+"level": 8,
+"tajuk": "Ejaan lama dan ejaan moden",
+"matlamat": "Mengenal ciri ejaan dalam teks lama",
+"min": 7,
+"blocks": [
+{
+"t": "p",
+"x": "Teks lama tidak \"salah ejaan\". Ia mengikut kelaziman zamannya. Dalam aplikasi ini semua latihan menggunakan ejaan moden; contoh lama ditandakan dengan jelas."
+},
+{
+"t": "old",
+"x": [
+[
+"serai",
+"سري",
+"سراي",
+"5.1",
+"Dahulu diftong ai ditulis dengan ya sahaja, jadi serai dan seri kelihatan sama."
+],
+[
+"rayau",
+"رايو",
+"راياو",
+"5.2",
+"Dahulu diftong au ditulis dengan wau sahaja, jadi rayau dan rayu kelihatan sama."
+],
+[
+"naik",
+"نائيک",
+"ناءيق",
+"6.3",
+"Bunyi k akhir pernah ditulis dengan qaf, kaf atau hamzah."
+],
+[
+"datuk",
+"داتوء",
+"داتوق",
+"6.3",
+"Hamzah pernah digunakan untuk hentian glotis di hujung."
+],
+[
+"lantik",
+"لنتيق",
+"لانتيق",
+"8.17",
+"Dahulu lantik dan lentik dieja serupa."
+]
+]
+},
+{
+"t": "tip",
+"x": "Dalam banyak manuskrip, titik huruf seperti ڤ, ڠ dan ݢ kadangkala tidak lengkap, dan tanda baca hampir tiada. Pembaca bergantung pada konteks."
+}
+],
+"quiz": {
+"types": [
+"lama-baharu"
+],
+"n": 8
+}
+},
+{
+"id": "8-6",
+"level": 8,
+"tajuk": "Kosa kata hikayat",
+"matlamat": "Memahami perkataan Melayu klasik",
+"min": 8,
+"blocks": [
+{
+"t": "archaic",
+"x": "semua"
+}
+],
+"quiz": {
+"types": [
+"klasik-maksud"
+],
+"n": 9
+}
+},
+{
+"id": "8-7",
+"level": 8,
+"tajuk": "Syair dan gurindam",
+"matlamat": "Membaca puisi klasik",
+"min": 9,
+"blocks": [
+{
+"t": "passage",
+"x": "p9"
+},
+{
+"t": "passage",
+"x": "p10"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi"
+],
+"passage": "p10",
+"n": 6
+}
+},
+{
+"id": "8-8",
+"level": 8,
+"tajuk": "Gaya bahasa hikayat",
+"matlamat": "Membaca prosa klasik",
+"min": 9,
+"blocks": [
+{
+"t": "passage",
+"x": "p11"
+}
+],
+"quiz": {
+"types": [
+"faham",
+"susun-baris",
+"baris-rumi",
+"klasik-maksud"
+],
+"passage": "p11",
+"n": 8
+}
+},
+{
+"id": "8-9",
+"level": 8,
+"tajuk": "Imlak dan terjemahan",
+"matlamat": "Menulis apa yang didengar",
+"min": 10,
+"blocks": [
+{
+"t": "p",
+"x": "Dengar, kemudian taip dalam Jawi. Ini latihan paling mencabar kerana anda perlu mendengar, mengeja dan mengingat peraturan serentak."
+},
+{
+"t": "sents",
+"x": [
+"s01",
+"s04",
+"s09",
+"s12"
+]
+}
+],
+"quiz": {
+"types": [
+"imlak-kata",
+"imlak-ayat",
+"taip-ayat"
+],
+"words": [
+"sekolah",
+"keluarga",
+"bunga",
+"tiga",
+"pokok",
+"laut",
+"matahari",
+"masjid",
+"semut",
+"kereta",
+"surat",
+"sungai"
+],
+"sents": [
+"s01",
+"s02",
+"s03",
+"s04",
+"s05",
+"s07"
+],
+"n": 8
+}
+},
+{
+"id": "8-10",
+"level": 8,
+"tajuk": "Menulis perenggan sendiri",
+"matlamat": "Mengarang secara bebas",
+"min": 12,
+"blocks": [
+{
+"t": "compose",
+"x": [
+"Ceritakan tentang keluarga anda dalam tiga ayat.",
+"Terangkan apa yang anda lakukan pagi ini.",
+"Tulis sepucuk surat pendek kepada guru anda."
+]
+}
+],
+"quiz": {
+"types": [
+"taip-ayat",
+"susun-ayat",
+"imlak-kata"
+],
+"words": [
+"keluarga",
+"rumah",
+"sekolah",
+"makan"
+],
+"sents": [
+"s01",
+"s03",
+"s07",
+"s09",
+"s12",
+"s14"
+],
+"n": 8
+}
+}
+]
+}
